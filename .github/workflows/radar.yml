@@ -2,41 +2,45 @@ name: Opportunity Radar — daily update + reminders
 
 on:
   schedule:
-    # Three runs a day (UTC). The 03:00 run also scrapes fresh listings.
-    # 03:00 UTC = 8:30 AM IST, 11:00 = 4:30 PM IST, 19:00 = 12:30 AM IST.
-    - cron: "0 3 * * *"
-    - cron: "0 11 * * *"
-    - cron: "0 19 * * *"
-  workflow_dispatch: {}   # lets you press a "Run" button to test manually
+    - cron: "0 3 * * *"    # 8:30 AM IST: refresh the board, then remind
+    - cron: "0 11 * * *"   # 4:30 PM IST: final-day reminders only
+    - cron: "0 19 * * *"   # 12:30 AM IST: final-day reminders only
+  workflow_dispatch: {}
 
 permissions:
   contents: write
+
+concurrency: radar
 
 jobs:
   radar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
-      - name: Scrape fresh listings (morning run only)
+      - name: Refresh the board
         if: github.event.schedule == '0 3 * * *' || github.event_name == 'workflow_dispatch'
         run: python scraper/update_opportunities.py
 
-      - name: Commit updated board data
-        if: github.event.schedule == '0 3 * * *' || github.event_name == 'workflow_dispatch'
+      # The next two run even if the refresh reported a problem: it still leaves a good board behind.
+      - name: Commit the board
+        if: always() && (github.event.schedule == '0 3 * * *' || github.event_name == 'workflow_dispatch')
         run: |
           git config user.name "radar-bot"
           git config user.email "actions@github.com"
-          git add opportunities.json data.js
-          git diff --cached --quiet || git commit -m "Daily board refresh"
+          git add opportunities.json data.js deadlines.ics
+          git diff --cached --quiet && exit 0
+          git commit -m "Daily board refresh"
+          git pull --rebase
           git push
 
-      - name: Send deadline reminder emails
+      - name: Send reminders
+        if: always()
         env:
+          RADAR_SCHEDULE: ${{ github.event.schedule }}
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           BOARD_URL: ${{ secrets.BOARD_URL }}

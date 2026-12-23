@@ -1,0 +1,946 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//opportunity-radar//EN
+X-WR-CALNAME:Opportunity deadlines
+BEGIN:VEVENT
+UID:g-step-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Closes (estimated): Google STEP 2027 (India)
+DESCRIPTION:For 1st/2nd-years. India window historically opens Sep–Oct.
+  Check weekly from September.\nhttps://buildyourfuture.withgoogle.com/pr
+ ograms/step/
+URL:https://buildyourfuture.withgoogle.com/programs/step/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Google STEP 2027 (India)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:msft-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): Microsoft Internships 2027 (India)
+DESCRIPTION:Explore program targets 1st/2nd years. India roles open ~Augu
+ st.\nhttps://careers.microsoft.com/v2/global/en/universityinternship
+URL:https://careers.microsoft.com/v2/global/en/universityinternship
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Microsoft Internships 2027 (India)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amzn-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Closes (estimated): Amazon SDE Intern 2027 (India)
+DESCRIPTION:Amazon posts FIRST every cycle (Jul–Aug). Watch from now.\n
+ https://www.amazon.jobs/en/teams/internships-for-students
+URL:https://www.amazon.jobs/en/teams/internships-for-students
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Amazon SDE Intern 2027 (India)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nvda-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Closes (estimated): NVIDIA Ignite 2027
+DESCRIPTION:13-day window only (historically Oct 6–19). Early-ID progra
+ m for 1st/2nd years.\nhttps://www.nvidia.com/en-us/about-nvidia/careers/
+ university-recruiting/
+URL:https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiti
+ ng/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:NVIDIA Ignite 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meta-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Closes (estimated): Meta SWE Intern 2027
+DESCRIPTION:Opens Sep–Oct\; fast pipeline once you're in.\nhttps://www.
+ metacareers.com/careerprograms/students
+URL:https://www.metacareers.com/careerprograms/students
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Meta SWE Intern 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fk-grid@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Closes (estimated): Flipkart GRiD 8.0
+DESCRIPTION:India's biggest campus challenge → PPIs/internships. Reg. u
+ sually Jul–Aug.\nhttps://unstop.com/
+URL:https://unstop.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Flipkart GRiD 8.0
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gsoc-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Closes (estimated): Google Summer of Code 2027
+DESCRIPTION:Remote\, paid\, perfect for 1st-years. Start contributing to 
+ an org NOW\; proposals due ~April.\nhttps://summerofcode.withgoogle.com/
+URL:https://summerofcode.withgoogle.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Google Summer of Code 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Closes (estimated): Jane Street 2027 Internships (QT/QR/SWE)
+DESCRIPTION:NY/London/HK open ~Aug 2026. HK office runs a dedicated India
+  round (info session ~April–May 2027\, janestreet.com/gtku).\nhttps://
+ www.janestreet.com/join-jane-street/internships/
+URL:https://www.janestreet.com/join-jane-street/internships/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Jane Street 2027 Internships (QT/QR/SWE)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:optiver-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Closes (estimated): Optiver Summer 2027 (Trading & Tech)
+DESCRIPTION:Opens ~Aug. The 80-in-8 mental-math test is the first filter 
+ — drill Zetamac.\nhttps://optiver.com/working-at-optiver/career-opport
+ unities/
+URL:https://optiver.com/working-at-optiver/career-opportunities/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Optiver Summer 2027 (Trading & Tech)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:optiver-off@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): Optiver / IMC off-cycle & winter internships 
+ 2026–27
+DESCRIPTION:Both firms run off-season (winter/spring) intern intakes outs
+ ide the summer rush — less competition\, same door.\nhttps://optiver.c
+ om/working-at-optiver/career-opportunities/
+URL:https://optiver.com/working-at-optiver/career-opportunities/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Optiver / IMC off-cycle & winter internships 2026–27
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deshaw-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Closes (estimated): D. E. Shaw India — Summer Intern 2027
+DESCRIPTION:Hyderabad office recruits BITS heavily\, on- and off-campus.\
+ nhttps://www.deshawindia.com/careers
+URL:https://www.deshawindia.com/careers
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:D. E. Shaw India — Summer Intern 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hrt-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): Hudson River Trading 2027 Internships
+DESCRIPTION:Algo dev / SWE / quant research. Opens ~Aug 2026.\nhttps://ww
+ w.hudsonrivertrading.com/careers/
+URL:https://www.hudsonrivertrading.com/careers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Hudson River Trading 2027 Internships
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gs-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Closes (estimated): Goldman Sachs 2027 Summer Analyst (India)
+DESCRIPTION:Bengaluru engineering + global markets. India apps open ~Aug
+ –Sep.\nhttps://www.goldmansachs.com/careers/students/programs-and-inte
+ rnships
+URL:https://www.goldmansachs.com/careers/students/programs-and-internship
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Goldman Sachs 2027 Summer Analyst (India)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jpm-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): J.P. Morgan 2027 Summer Internship (India)
+DESCRIPTION:SWE + quant tracks\; code-for-good hackathon is a side door.\
+ nhttps://careers.jpmorgan.com/in/en/students/programs
+URL:https://careers.jpmorgan.com/in/en/students/programs
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:J.P. Morgan 2027 Summer Internship (India)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nma-cn@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Closes (estimated): Neuromatch Academy — Computational Neurosci
+ ence 2027
+DESCRIPTION:Apps open Feb 2027\, close ~mid-March\; course runs July. Inc
+ ome-adjusted fees. THE entry into comp-neuro.\nhttps://neuromatch.io/com
+ putational-neuroscience/
+URL:https://neuromatch.io/computational-neuroscience/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Neuromatch Academy — Computational Neuroscience 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nma-dl@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Closes (estimated): Neuromatch Academy — Deep Learning / NeuroA
+ I 2027
+DESCRIPTION:Same portal & window as comp-neuro track. Group research proj
+ ect + mentor included.\nhttps://neuromatch.io/courses/
+URL:https://neuromatch.io/courses/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Neuromatch Academy — Deep Learning / NeuroAI 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mitacs-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Closes (estimated): MITACS Globalink Research Internship 2027 (Ca
+ nada)
+DESCRIPTION:Fully funded 12-week summer research in Canada. Apply in Aug
+ –Sep of your 2nd year.\nhttps://www.mitacs.ca/our-programs/globalink-r
+ esearch-internship-students/
+URL:https://www.mitacs.ca/our-programs/globalink-research-internship-stud
+ ents/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MITACS Globalink Research Internship 2027 (Canada)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:daad-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Closes (estimated): DAAD WISE 2027 (Germany)
+DESCRIPTION:Funded summer research in Germany\; typically for 3rd-years 
+ — bookmark for your cycle.\nhttps://www.daad.in/en/study-research-in-g
+ ermany/scholarships/wise/
+URL:https://www.daad.in/en/study-research-in-germany/scholarships/wise/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:DAAD WISE 2027 (Germany)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:epfl-e3@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes (estimated): EPFL E3 Excellence Internship 2027
+DESCRIPTION:Paid summer research at a top-5 European CS school.\nhttps://
+ www.epfl.ch/schools/ic/education/excellence-internships/
+URL:https://www.epfl.ch/schools/ic/education/excellence-internships/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:EPFL E3 Excellence Internship 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eth-ssrf@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes (estimated): ETH Zürich Student Summer Research Fellowshi
+ p 2027
+DESCRIPTION:CS dept fellowship\, fully funded\, undergrads welcome (2 yrs
+  of study by start).\nhttps://inf.ethz.ch/studies/summer-research-fellow
+ ship.html
+URL:https://inf.ethz.ch/studies/summer-research-fellowship.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ETH Zürich Student Summer Research Fellowship 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ias-srfp@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes (estimated): IAS–INSA–NASI Summer Research Fellowship 
+ 2027 (India)
+DESCRIPTION:Places you with IISc/IIT/TIFR professors incl. neuroscience l
+ abs. Apps ~Oct–Nov.\nhttps://www.ias.ac.in/Initiatives/Science_Educati
+ on/Summer_Research_Fellowship_Programme
+URL:https://www.ias.ac.in/Initiatives/Science_Education/Summer_Research_F
+ ellowship_Programme
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IAS–INSA–NASI Summer Research Fellowship 2027 (India)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spar@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:Closes (estimated): SPAR — Supervised Program for Alignment Res
+ earch (remote)
+DESCRIPTION:Remote\, part-time AI-safety research with a mentor. Two roun
+ ds/year\; undergrad-friendly.\nhttps://sparai.org/
+URL:https://sparai.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:SPAR — Supervised Program for Alignment Research (remote)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mats@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Closes (estimated): MATS — ML Alignment Theory Scholars (Winter
+  2027)
+DESCRIPTION:Mentored alignment research (Berkeley + remote streams). Apps
+  ~Oct for winter cohort.\nhttps://www.matsprogram.org/
+URL:https://www.matsprogram.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MATS — ML Alignment Theory Scholars (Winter 2027)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cohere-scholars@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:Closes (estimated): Cohere Labs Scholars Program 2027
+DESCRIPTION:8-month paid\, remote-friendly research residency. No PhD nee
+ ded\; unusual backgrounds welcome.\nhttps://cohere.com/research/scholars
+ -program
+URL:https://cohere.com/research/scholars-program
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Cohere Labs Scholars Program 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fatima@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Closes (estimated): Fatima Fellowship 2027 (remote)
+DESCRIPTION:9-month remote research mentorship pairing you with a PhD/ind
+ ustry researcher. Undergrad-friendly.\nhttps://www.fatimafellowship.com/
+URL:https://www.fatimafellowship.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Fatima Fellowship 2027 (remote)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hackmit-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:Closes: HackMIT 2026 (event Sep 19–20)
+DESCRIPTION:Registration closed July 4\, 2026. Set a June 2027 reminder f
+ or the next cycle.\nhttps://hackmit.org/
+URL:https://hackmit.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:HackMIT 2026 (event Sep 19–20)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sih-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Closes (estimated): Smart India Hackathon 2026
+DESCRIPTION:India's biggest hackathon\; team via your college SPOC. Reg. 
+ ~Aug–Sep.\nhttps://sih.gov.in/
+URL:https://sih.gov.in/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Smart India Hackathon 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ethindia-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Closes (estimated): ETHIndia 2026 (Devfolio)
+DESCRIPTION:Asia's largest Ethereum hackathon\, Bengaluru\, ~December. Gr
+ eat travel-grant culture.\nhttps://ethindia.co/
+URL:https://ethindia.co/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ETHIndia 2026 (Devfolio)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hackon-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Closes (estimated): Amazon HackOn 2026
+DESCRIPTION:Amazon's India hackathon — finalists routinely receive PPI 
+ conversations. Watch Unstop for the drop.\nhttps://unstop.com/
+URL:https://unstop.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Amazon HackOn 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:imagine-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes (estimated): Microsoft Imagine Cup 2027
+DESCRIPTION:Global student startup/AI competition\; rounds run into sprin
+ g 2027.\nhttps://imaginecup.microsoft.com/
+URL:https://imaginecup.microsoft.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Microsoft Imagine Cup 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:genai-x@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): Google GenAI Exchange Hackathon (India)
+DESCRIPTION:India-focused GenAI build event\; watch Hack2skill + Google C
+ loud India.\nhttps://vision.hack2skill.com/
+URL:https://vision.hack2skill.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Google GenAI Exchange Hackathon (India)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:icpc-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): ICPC 2026–27 India regionals (Amritapuri / 
+ Kanpur / Gwalior)
+DESCRIPTION:Team of 3 + coach\; registration ~Sep–Oct. The most respect
+ ed CP credential quant firms scout.\nhttps://icpc.global/
+URL:https://icpc.global/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:ICPC 2026–27 India regionals (Amritapuri / Kanpur / Gwalior
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aoc-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Advent of Code 2026 (Dec 1–25)
+DESCRIPTION:25 days of puzzles every December. Free\, cult-loved\, and a 
+ lovely daily ritual during winter break.\nhttps://adventofcode.com/
+URL:https://adventofcode.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Advent of Code 2026 (Dec 1–25)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wow-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Closes (estimated): Amazon WoW 2026 (India)
+DESCRIPTION:Networking platform + direct SDE internship pipeline for wome
+ n engineering students. Reg. Jul–Sep — this is YOUR window.\nhttps:/
+ /www.amazon.jobs/content/en/career-programs/university/wow
+URL:https://www.amazon.jobs/content/en/career-programs/university/wow
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Amazon WoW 2026 (India)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adobe-wit@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Closes (estimated): Adobe India Women-in-Technology Scholarship 2
+ 027
+DESCRIPTION:Covers tuition + Adobe India internship + mentor + GHC India 
+ trip.\nhttps://research.adobe.com/scholarship/
+URL:https://research.adobe.com/scholarship/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Adobe India Women-in-Technology Scholarship 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gen-google@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes (estimated): Generation Google Scholarship 2027 (APAC)
+DESCRIPTION:USD 2\,500 + community for women in CS\, 1st/2nd years eligib
+ le.\nhttps://buildyourfuture.withgoogle.com/scholarships/generation-goog
+ le-scholarship-apac
+URL:https://buildyourfuture.withgoogle.com/scholarships/generation-google
+ -scholarship-apac
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Generation Google Scholarship 2027 (APAC)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ghc-india@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): Grace Hopper Celebration India 2026
+DESCRIPTION:Bengaluru\, ~November. Massive career fair — companies inte
+ rview on the floor. Student scholarships available.\nhttps://ghcindia.an
+ itab.org/
+URL:https://ghcindia.anitab.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Grace Hopper Celebration India 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hrt-wit@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): HRT Women in Trading & Technology (early ID)
+DESCRIPTION:Designed for 1st/2nd-year women — direct pipeline into HRT 
+ internships.\nhttps://www.hudsonrivertrading.com/careers/
+URL:https://www.hudsonrivertrading.com/careers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:HRT Women in Trading & Technology (early ID)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:deshaw-ascend@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): D. E. Shaw India — Ascender / women's progr
+ ams
+DESCRIPTION:Early-engagement program for women at Indian campuses → int
+ ernship pipeline.\nhttps://www.deshawindia.com/careers
+URL:https://www.deshawindia.com/careers
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:D. E. Shaw India — Ascender / women's programs
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:we-google@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes (estimated): TalentSprint WE (supported by Google)
+DESCRIPTION:2-year program for women engineers in India\, 1st/2nd years 
+ — scholarship + Google mentorship.\nhttps://we.talentsprint.com/
+URL:https://we.talentsprint.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:TalentSprint WE (supported by Google)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yc-w27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Closes (estimated): Y Combinator Winter 2027 batch
+DESCRIPTION:Free Startup School is open anytime.\nhttps://www.ycombinator
+ .com/apply
+URL:https://www.ycombinator.com/apply
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Y Combinator Winter 2027 batch
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neo@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Closes (estimated): Neo Scholars 2027
+DESCRIPTION:Elite CS-student community + $25K grant option (US-centric bu
+ t international admits exist).\nhttps://neo.com/scholars
+URL:https://neo.com/scholars
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Neo Scholars 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tata-ic@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): Tata Imagination Challenge 2026
+DESCRIPTION:India's largest student ideathon — student track\, big priz
+ e pool\, opens ~Aug–Sep.\nhttps://unstop.com/
+URL:https://unstop.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Tata Imagination Challenge 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:neurips-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): NeurIPS 2026 — student volunteer & travel g
+ rants
+DESCRIPTION:Volunteering = free registration to the biggest AI conference
+ . Apps open ~3 months before the December event.\nhttps://neurips.cc/
+URL:https://neurips.cc/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:NeurIPS 2026 — student volunteer & travel grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mlh-fellow-f26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Closes (estimated): MLH Fellowship — Fall 2026 batch
+DESCRIPTION:12-week remote\, stipended open-source fellowship. Fall apps 
+ close late July — this window is NOW.\nhttps://fellowship.mlh.io/
+URL:https://fellowship.mlh.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:MLH Fellowship — Fall 2026 batch
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lfx-f26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:Closes (estimated): LFX Mentorship — Fall 2026 term (Sep–Nov)
+DESCRIPTION:Remote\, paid open-source mentorship with real maintainers. F
+ all term apps ~early Aug.\nhttps://mentorship.lfx.linuxfoundation.org/
+URL:https://mentorship.lfx.linuxfoundation.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:LFX Mentorship — Fall 2026 term (Sep–Nov)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hackercup-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Closes (estimated): Meta Hacker Cup 2026
+DESCRIPTION:Global CP contest\; practice round ~Sep. T-shirts at Round 2\
+ , résumé signal throughout.\nhttps://www.facebook.com/codingcompetitio
+ ns/hacker-cup
+URL:https://www.facebook.com/codingcompetitions/hacker-cup
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Meta Hacker Cup 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ieeextreme-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Closes (estimated): IEEEXtreme 20.0 (24-hour global contest)
+DESCRIPTION:24h team programming marathon\, ~late Oct. Needs IEEE student
+  membership.\nhttps://ieeextreme.org/
+URL:https://ieeextreme.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IEEEXtreme 20.0 (24-hour global contest)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eyantra-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Closes (estimated): e-Yantra Robotics Competition 2026–27
+DESCRIPTION:National robotics comp\; winners get IIT-B summer internships
+ . Reg. ~Aug–Sep.\nhttps://www.e-yantra.org/
+URL:https://www.e-yantra.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:e-Yantra Robotics Competition 2026–27
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wq-iqc@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Closes (estimated): WorldQuant International Quant Championship 2
+ 027
+DESCRIPTION:Annual global alpha-building contest\; strong finishers get B
+ RAIN consultancy + interviews. Reg. ~Feb.\nhttps://www.worldquant.com/
+URL:https://www.worldquant.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:WorldQuant International Quant Championship 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:imc-prosperity@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Closes (estimated): IMC Prosperity (global trading challenge)
+DESCRIPTION:15-day algorithmic + manual trading game\, teams of 5\, ~Apri
+ l. Superb quant résumé line for a 1st-year.\nhttps://prosperity.imc.co
+ m/
+URL:https://prosperity.imc.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:IMC Prosperity (global trading challenge)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ntu-ic@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): NTU India Connect Research Internship (winter
+  2026 intake)
+DESCRIPTION:2–6 month research at NTU for Indian students\; winter inta
+ ke apps ~Sep. Remote options have existed.\nhttps://www.ntu.edu.sg/educa
+ tion/india-connect-sg
+URL:https://www.ntu.edu.sg/education/india-connect-sg
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:NTU India Connect Research Internship (winter 2026 intake)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aisc-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Closes (estimated): AI Safety Camp 2027 (remote)
+DESCRIPTION:Part-time remote research teams\, ~Jan–Apr. Genuinely open 
+ to newcomers with evidence of effort.\nhttps://aisafety.camp/
+URL:https://aisafety.camp/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:AI Safety Camp 2027 (remote)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hacktoberfest-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Closes: Hacktoberfest 2026
+DESCRIPTION:Oct 1–31: merge a handful of open-source PRs\, earn the bad
+ ge\, and — more usefully — your first real OSS contributions.\nhttps
+ ://hacktoberfest.com/
+URL:https://hacktoberfest.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Hacktoberfest 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:myntra-hr@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:Closes (estimated): Myntra HackerRamp — WeForShe 2026
+DESCRIPTION:Women-only hackathon → PPIs. Registration typically closes 
+ late July — check Unstop NOW.\nhttps://unstop.com/
+URL:https://unstop.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Myntra HackerRamp — WeForShe 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:outreachy-dec26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:Closes (estimated): Outreachy — December 2026 cohort (remote\, 
+ paid)
+DESCRIPTION:US$7\,000 remote open-source internship for women & underrepr
+ esented folks. Initial apps ~Aug–Sep.\nhttps://www.outreachy.org/
+URL:https://www.outreachy.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Outreachy — December 2026 cohort (remote\, paid)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:geekgoddess-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Closes (estimated): TechGig Geek Goddess 2026
+DESCRIPTION:India's largest women-in-tech coding competition\; hiring par
+ tners interview finalists.\nhttps://www.techgig.com/geekgoddess
+URL:https://www.techgig.com/geekgoddess
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:TechGig Geek Goddess 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ghc-26@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Closes (estimated): Grace Hopper Celebration 2026 (Anaheim)
+DESCRIPTION:World's largest women-in-tech gathering\, late 2026. Student 
+ scholarships + academic rates\; virtual tickets exist.\nhttps://ghc.anit
+ ab.org/
+URL:https://ghc.anitab.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Grace Hopper Celebration 2026 (Anaheim)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:codehers-27@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes (estimated): Walmart CodeHers 2027 (India)
+DESCRIPTION:Women-only coding contest → internships/offers. Reg. usuall
+ y Dec–Jan.\nhttps://unstop.com/
+URL:https://unstop.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Walmart CodeHers 2027 (India)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fk-runway@opportunity-radar
+DTSTAMP:20261223T072956Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Closes (estimated): Flipkart Runway 2027 (women)
+DESCRIPTION:Women-only challenge → SDE internship PPOs. Reg. ~Jan–Feb
+ .\nhttps://unstop.com/
+URL:https://unstop.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Flipkart Runway 2027 (women)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

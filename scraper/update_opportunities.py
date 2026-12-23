@@ -1,104 +1,143 @@
 """
-Daily updater for Opportunity Radar.
+Daily refresh.
 
-What it does, in plain words:
-1. Downloads the latest internship list from the SimplifyJobs Summer-2027
-   GitHub repository (a community-maintained list, updated daily, that
-   permits this kind of use — unlike LinkedIn, which forbids scraping).
-2. Merges any NEW active listings into our opportunities.json.
-3. Rewrites data.js so the website shows the fresh data.
-
-Run by GitHub Actions every day. You never run this by hand
-(but you can: `python scraper/update_opportunities.py`).
+1. Reads the hand-edited list, curated.json. If someone broke it, the last good copy is
+   used and the run ends in an error so that GitHub emails the owner. The board and the
+   reminders keep working either way.
+2. Pulls active Summer 2027 internships from the SimplifyJobs community tracker.
+3. Writes opportunities.json, data.js (for the page) and deadlines.ics (for calendars).
 """
+from __future__ import annotations
+
 import json
 import re
+import sys
 import urllib.request
-from datetime import datetime, timezone
-from pathlib import Path
+from datetime import date, datetime, timedelta, timezone
 
-ROOT = Path(__file__).resolve().parent.parent
-DATA_FILE = ROOT / "opportunities.json"
-DATA_JS = ROOT / "data.js"
+import board
 
-# Community trackers that publish machine-readable listing files.
-# We try each URL until one works (repos sometimes rename branches).
-SIMPLIFY_URLS = [
-    f"https://raw.githubusercontent.com/SimplifyJobs/{season}/{branch}/.github/scripts/listings.json"
-    for season in ("Summer2027-Internships", "Summer2026-Internships")
-    for branch in ("dev", "main", "master")
-]
-
-MAX_SCRAPED = 40  # keep the board readable — newest N scraped roles only
+LISTINGS = "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/{}/.github/scripts/listings.json"
+TRACKER = "https://github.com/SimplifyJobs/Summer2027-Internships"
+TERM = "Summer 2027"
+MAX_INDIA, MAX_REMOTE, MAX_OTHER = 30, 15, 25
+SECTION_BY_CATEGORY = {"Quant": "quant", "Software": "tech", "Software Engineering": "tech", "AI/ML/Data": "tech",
+                       "Data Science, AI & Machine Learning": "tech"}
 
 
-def fetch_json(url: str):
-    req = urllib.request.Request(url, headers={"User-Agent": "opportunity-radar/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode())
-
-
-def load_current():
-    return json.loads(DATA_FILE.read_text())
-
-
-def pull_simplify():
-    """Return fresh tech listings from the Simplify tracker, newest first."""
-    raw = None
-    for url in SIMPLIFY_URLS:
+def fetch_listings() -> list[dict]:
+    for branch in ("dev", "main"):
         try:
-            raw = fetch_json(url)
-            break
-        except Exception as e:  # noqa: BLE001 — try next mirror
-            print(f"  could not fetch {url}: {e}")
-    if not raw:
-        print("  Simplify tracker unreachable today; keeping existing data.")
-        return []
+            request = urllib.request.Request(LISTINGS.format(branch), headers={"User-Agent": "opportunity-radar"})
+            with urllib.request.urlopen(request, timeout=30) as response:
+                data = json.load(response)
+            if isinstance(data, list) and data:
+                return data
+        except (OSError, ValueError) as exc:
+            print(f"  could not read the {branch} branch: {exc}")
+    return []
 
-    out = []
-    for item in raw:
-        if not item.get("active", False):
+
+def group(locations: list[str]) -> str:
+    text = " | ".join(locations)
+    if re.search(r"\bIndia\b", text):
+        return "india"
+    # "Remote in USA" needs US work permission, so only unrestricted remote counts.
+    return "remote" if re.search(r"\bRemote\b(?! in )", text) else "other"
+
+
+def convert(listings: list[dict]) -> list[dict]:
+    """Newest first within India, then remote, then everywhere else."""
+    limits = {"india": MAX_INDIA, "remote": MAX_REMOTE, "other": MAX_OTHER}
+    picked: dict[str, list[dict]] = {name: [] for name in limits}
+    seen: set[str] = set()
+    for item in sorted(listings, key=lambda x: x.get("date_posted") or 0, reverse=True):
+        title, company = (item.get("title") or "").strip(), (item.get("company_name") or "").strip()
+        url, section = item.get("url") or "", SECTION_BY_CATEGORY.get(item.get("category"))
+        degrees = item.get("degrees") or []
+        if (not item.get("active") or item.get("is_visible") is False or not section or not title or not company
+                or not url.startswith(("http://", "https://")) or TERM not in (item.get("terms") or [])
+                or (degrees and "Bachelor's" not in degrees)):
             continue
-        title = item.get("title", "").strip()
-        company = item.get("company_name", "").strip()
-        link = item.get("url") or item.get("application_link") or ""
-        posted = item.get("date_posted") or 0
-        if not (title and company and link):
+        slug = re.sub(r"[^a-z0-9]+", "-", f"{company}-{title}".lower()).strip("-")
+        bucket = picked[group(item.get("locations") or [])]
+        if slug in seen or len(bucket) >= limits[group(item.get("locations") or [])]:
             continue
-        slug = re.sub(r"[^a-z0-9]+", "-", f"{company}-{title}".lower())[:60]
-        out.append({
-            "id": f"scr-{slug}",
-            "section": "tech",
-            "title": f"{title} — {company}",
-            "org": company,
-            "deadline": None,  # tracker roles are rolling; apply fast
-            "confirmed": True,
-            "url": link,
-            "note": "Auto-scraped from the Simplify Summer-2027 tracker. Rolling — apply within days of posting.",
-            "_posted": posted,
+        seen.add(slug)
+        places = item.get("locations") or []
+        where = "; ".join(places[:3]) + (f" and {len(places) - 3} more" if len(places) > 3 else "")
+        posted = datetime.fromtimestamp(item.get("date_posted") or 0, timezone.utc)
+        bucket.append({
+            "id": board.SCRAPED_PREFIX + slug, "section": section, "title": f"{title} — {company}", "org": company,
+            "deadline": None, "confirmed": True, "url": url,
+            "note": f"{where or 'Location not listed'}. Posted {posted.day} {posted:%b %Y}. From the Simplify tracker; rolling, so apply early.",
         })
-    out.sort(key=lambda x: x["_posted"], reverse=True)
-    for o in out:
-        o.pop("_posted", None)
-    return out[:MAX_SCRAPED]
+    return picked["india"] + picked["remote"] + picked["other"]
 
 
-def main():
-    data = load_current()
-    curated = [o for o in data if not o["id"].startswith("scr-")]
-    print(f"{len(curated)} curated entries kept.")
+def calendar(entries: list[dict], now: datetime) -> str:
+    def text(value: str) -> str:
+        return value.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 
-    scraped = pull_simplify()
-    print(f"{len(scraped)} active roles pulled from Simplify tracker.")
+    def fold(line: str) -> str:  # lines may hold at most 75 bytes
+        out, size = "", 0
+        for char in line:
+            width = len(char.encode())
+            if size + width > 73:
+                out, size = out + "\r\n ", 1
+            out, size = out + char, size + width
+        return out
 
-    merged = curated + scraped
-    DATA_FILE.write_text(json.dumps(merged, indent=1))
-    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    DATA_JS.write_text(
-        f"// auto-generated {stamp}\nwindow.OPPORTUNITIES = " + json.dumps(merged) + ";"
-    )
-    print(f"Board now has {len(merged)} listings. Updated {stamp}.")
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//opportunity-radar//EN", "X-WR-CALNAME:Opportunity deadlines"]
+    for o in entries:
+        if not o["deadline"]:
+            continue
+        day = date.fromisoformat(o["deadline"])
+        label = "Closes" if o["confirmed"] else "Closes (estimated)"
+        lines += ["BEGIN:VEVENT", f"UID:{o['id']}@opportunity-radar", f"DTSTAMP:{now:%Y%m%dT%H%M%SZ}",
+                  f"DTSTART;VALUE=DATE:{day:%Y%m%d}", f"DTEND;VALUE=DATE:{day + timedelta(days=1):%Y%m%d}",
+                  f"SUMMARY:{label}: {text(o['title'])}", f"DESCRIPTION:{text(o.get('note', ''))}\\n{text(o['url'])}",
+                  f"URL:{o['url']}", "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-P3D",
+                  f"DESCRIPTION:{text(o['title'])}", "END:VALARM", "END:VEVENT"]
+    return "\r\n".join(fold(line) for line in lines + ["END:VCALENDAR"]) + "\r\n"
+
+
+def main() -> int:
+    previous: list[dict] = []
+    error = None
+    try:
+        previous = board.load(board.BOARD)
+    except (board.DataError, OSError) as exc:
+        print(f"  ignoring the old board: {exc}")
+    try:
+        curated = board.load(board.CURATED)
+    except (board.DataError, OSError) as exc:
+        error = str(exc)
+        curated = [o for o in previous if not o["id"].startswith(board.SCRAPED_PREFIX)]
+        if not curated:
+            print(f"::error::curated.json is broken and there is no earlier copy:\n{error}")
+            return 1
+
+    scraped = convert(fetch_listings())
+    if not scraped:
+        print("  tracker unavailable; keeping the listings from last time")
+        scraped = [o for o in previous if o["id"].startswith(board.SCRAPED_PREFIX)]
+
+    merged = board.check(curated + scraped)
+    now = datetime.now(timezone.utc)
+    board.BOARD.write_text(json.dumps(merged, indent=1, ensure_ascii=False) + "\n", "utf-8")
+    payload = json.dumps(merged, ensure_ascii=False).replace("</", "<\\/")
+    (board.ROOT / "data.js").write_text(
+        "// Generated by scraper/update_opportunities.py. Edit curated.json instead.\n"
+        f"window.RADAR = {json.dumps({'updated': now.isoformat(timespec='seconds')})};\n"
+        f"window.OPPORTUNITIES = {payload};\n", "utf-8")
+    (board.ROOT / "deadlines.ics").write_bytes(calendar(curated, now).encode())
+    print(f"Board has {len(curated)} curated and {len(scraped)} scraped listings.")
+    if error:
+        print("::error::curated.json has problems, so the last good copy was used. " + error.replace("\n", "%0A"))
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
