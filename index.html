@@ -3,186 +3,143 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Opportunity Almanac · 2026 → 2027</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,600&family=Karla:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<title>Opportunity Radar</title>
+<meta name="description" content="Internships, research, fellowships and hackathons for students, with live countdowns to every deadline.">
+<meta name="theme-color" content="#ffd3bd" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1d1238" media="(prefers-color-scheme: dark)">
 <style>
-:root{
-  --ink:#150F1E; --panel:#201631; --panel2:#291D3E; --line:#3B2B52; --hairline:#31234A;
-  --rose:#E3A6BE; --lilac:#C4AEE8; --gold:#E9C9A8; --cream:#F4EDF3; --mauve:#9D8AB5;
-  --coral:#EE8B84; --sage:#A9C9A6;
-  --serif:'Fraunces',Georgia,serif; --sans:'Karla',system-ui,sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--ink);color:var(--cream);font-family:var(--sans);min-height:100vh;
-  background-image:radial-gradient(ellipse 900px 420px at 78% -80px, rgba(196,174,232,.10), transparent 62%),
-                   radial-gradient(ellipse 620px 360px at 10% 0, rgba(227,166,190,.07), transparent 60%)}
-a{color:var(--rose)}
-.top{padding:44px clamp(18px,5vw,64px) 26px;display:flex;flex-wrap:wrap;gap:26px;align-items:flex-end;justify-content:space-between;border-bottom:1px solid var(--hairline)}
-.brand .eyebrow{font-size:11px;letter-spacing:.34em;color:var(--mauve);text-transform:uppercase}
-.brand h1{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(30px,5vw,52px);color:var(--cream);margin-top:8px;line-height:1.05}
-.brand h1 em{font-style:normal;color:var(--rose)}
-.brand p{color:var(--mauve);font-size:14px;margin-top:12px;max-width:56ch;line-height:1.6}
-.tonight{text-align:right;min-width:210px}
-.tonight .lbl{font-size:10px;letter-spacing:.3em;color:var(--mauve);text-transform:uppercase}
-.tonight .val{font-family:var(--serif);font-size:16px;color:var(--cream);margin:4px 0 14px}
-.tonight .next{color:var(--gold);font-style:italic}
-.tabs{display:flex;gap:10px;overflow-x:auto;padding:20px clamp(18px,5vw,64px) 6px;scrollbar-width:thin}
-.tab{font-size:11.5px;letter-spacing:.18em;white-space:nowrap;background:transparent;border:1px solid var(--line);color:var(--mauve);padding:9px 18px;border-radius:999px;cursor:pointer;text-transform:uppercase;transition:color .2s,border-color .2s}
-.tab:hover{color:var(--lilac);border-color:var(--lilac)}
-.tab.active{background:var(--panel2);color:var(--rose);border-color:var(--rose)}
-.tab:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
-.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:18px clamp(18px,5vw,64px) 2px}
-.search{flex:1;min-width:230px;background:var(--panel);border:1px solid var(--line);border-radius:999px;color:var(--cream);font-family:var(--sans);font-size:13.5px;padding:11px 20px}
-.search::placeholder{color:var(--mauve)}
-.search:focus{outline:none;border-color:var(--rose)}
-.brief-btn{background:none;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-size:11.5px;letter-spacing:.18em;padding:11px 20px;cursor:pointer;text-transform:uppercase}
-.brief-btn:hover{background:rgba(233,201,168,.08)}
-.legend{display:flex;gap:8px 22px;flex-wrap:wrap;padding:14px clamp(18px,5vw,64px);color:var(--mauve);font-size:12px;letter-spacing:.1em}
-.legend .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px}
-main{padding:4px clamp(18px,5vw,64px) 70px}
-.rowhead,.row{display:grid;grid-template-columns:minmax(240px,2.4fr) minmax(120px,1fr) 130px 105px 135px 96px;gap:16px;align-items:center;padding:16px 8px;border-bottom:1px solid var(--hairline)}
-.rowhead{font-size:10px;letter-spacing:.28em;color:var(--mauve);text-transform:uppercase}
-.row:hover{background:rgba(196,174,232,.045)}
-.op-name{font-family:var(--serif);font-weight:400;font-size:16.5px;color:var(--cream);line-height:1.3}
-.op-note{display:block;font-family:var(--sans);color:var(--mauve);font-size:12.5px;margin-top:5px;line-height:1.55}
-.op-org{color:var(--lilac);font-size:13px}
-.dl{font-size:13px;color:var(--cream)}
-.dl-est{color:var(--mauve);font-size:9.5px;letter-spacing:.14em;display:block;margin-top:2px}
-.cdown{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--gold)}
-.chip{font-size:10px;letter-spacing:.18em;text-transform:uppercase;display:inline-flex;align-items:center;gap:7px}
-.chip::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
-.c-open{color:var(--sage)}
-.c-soon{color:var(--gold)}
-.c-last{color:var(--coral);animation:breathe 2.4s ease-in-out infinite}
-.c-gone{color:var(--mauve);text-decoration:line-through}
-.c-gone::before{background:var(--line)}
-.c-roll{color:var(--lilac)}
-@keyframes breathe{50%{opacity:.45}}
-@media (prefers-reduced-motion:reduce){.c-last{animation:none}}
-.apply{font-size:11px;letter-spacing:.14em;color:var(--ink);background:var(--rose);padding:8px 14px;border-radius:999px;text-decoration:none;text-align:center;text-transform:uppercase;font-weight:700}
-.apply:hover{background:var(--lilac)}
-.apply.gone{background:var(--line);color:var(--mauve);pointer-events:none}
-.brief{display:none;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px clamp(18px,3.4vw,40px);margin:20px 0 10px;line-height:1.75;font-size:14px}
-.brief.open{display:block}
-.brief h3{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--rose);font-size:21px;margin-bottom:14px}
-.brief h4{color:var(--gold);font-size:11px;letter-spacing:.22em;margin:20px 0 7px;text-transform:uppercase}
-.brief p{color:#D8CCDF;margin-bottom:9px}
-.brief a{word-break:break-word}
-.count{color:var(--mauve);font-size:11px;letter-spacing:.18em;padding:18px 8px;text-transform:uppercase}
-.star{background:none;border:0;color:var(--mauve);font-size:19px;cursor:pointer;padding:4px 8px 4px 0;line-height:1}
-.star[aria-pressed=true]{color:var(--gold)}
-.act{display:flex;flex-direction:column;gap:7px;align-items:stretch}
-.mini{background:none;border:1px solid var(--line);border-radius:999px;color:var(--mauve);font:11px var(--sans);padding:5px 10px;cursor:pointer}
-.mini[aria-pressed=true]{color:var(--sage);border-color:var(--sage)}
-.star:focus-visible,.mini:focus-visible,.apply:focus-visible,.brief-btn:focus-visible,.search:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
-.views{display:flex;flex-wrap:wrap;gap:8px}
-.views select{background:var(--panel);border:1px solid var(--line);border-radius:999px;color:var(--cream);font:13px var(--sans);padding:10px 16px}
-.empty{padding:40px 8px;color:var(--mauve)}
-.stale{margin:16px clamp(18px,5vw,64px) 0;padding:12px 18px;border:1px solid var(--coral);border-radius:12px;color:var(--cream);font-size:13.5px}
-footer{border-top:1px solid var(--hairline);padding:24px clamp(18px,5vw,64px);color:var(--mauve);font-size:12.5px;line-height:1.7}
-@media(max-width:840px){
-  .rowhead{display:none}
-  .row{grid-template-columns:1fr 1fr;gap:10px;padding:18px 6px}
-  .row>.op-cell{grid-column:1/-1}
-  .tonight{text-align:left}
-}
+@font-face{font-family:Onest;src:url(onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fffaf7,#120d20);--ink:light-dark(#1d1533,#f6f1ff);--soft:light-dark(#5f5675,#b9afd2);
+  --card:light-dark(#ffffff,#1e1733);--glass:light-dark(rgb(255 255 255/.72),rgb(38 28 66/.72));--rim:light-dark(rgb(255 255 255/.9),rgb(255 255 255/.12));
+  --shade:light-dark(rgb(86 45 120/.13),rgb(0 0 0/.45));--spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1.004 83.8%,1)}
+*{box-sizing:border-box;margin:0;min-width:0}[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip;min-height:100dvh}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid light-dark(#5b2be0,#ffd28a);outline-offset:3px}
+.in{max-width:1180px;margin:auto;padding-inline:max(4vw,18px)}
+.tech{--a:#3f7bff;--b:#22c7f2}.quant{--a:#009c8c;--b:#5fdc8f}.research{--a:#7a3cf5;--b:#d07bff}.fellowship{--a:#f0562b;--b:#ffb347}
+.hackathon{--a:#f0287a;--b:#ff8f6b}.women{--a:#c02ad6;--b:#ff7fc0}.startup{--a:#d97a00;--b:#ffd447}.all{--a:#7a3cf5;--b:#ff7f9f}
+.sky{position:relative;isolation:isolate}
+.sky canvas,.sky .still{position:absolute;inset:0 0 -140px;width:100%;height:calc(100% + 140px);z-index:-1;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
+.sky .still{z-index:-2;background:light-dark(linear-gradient(120deg,#ffd3bd,#ffb3c9 35%,#c9b6ff 65%,#a9dcff),linear-gradient(120deg,#2a1658,#63286f 50%,#123f63))}
+.bar{display:flex;align-items:center;gap:10px;padding-block:20px}.bar b{font-size:18px;font-weight:700;letter-spacing:-.02em;margin-right:auto}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:99px;background:var(--glass);box-shadow:inset 0 0 0 1px var(--rim),0 6px 20px var(--shade);text-decoration:none;white-space:nowrap;color:inherit;font-weight:600;transition:transform .5s var(--spring)}
+.pill:hover{transform:translateY(-2px) scale(1.03)}.pill:active{transform:scale(.95)}
+h1{font-size:clamp(40px,7.4vw,84px);font-weight:700;line-height:1;letter-spacing:-.05em;margin-top:clamp(18px,4vw,48px);max-width:12em;text-wrap:balance}
+.lead{font-size:clamp(17px,2vw,20px);margin-top:16px;max-width:36em}
+.river{position:relative;margin-top:8px;overflow-x:auto;scrollbar-width:none;cursor:grab;-webkit-mask:linear-gradient(90deg,transparent,#000 3%,#000 95%,transparent);mask:linear-gradient(90deg,transparent,#000 3%,#000 95%,transparent)}
+.river::-webkit-scrollbar{display:none}.river.drag{cursor:grabbing}.river.drag *{pointer-events:none}
+.flow{position:relative;height:330px}.flow svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.flow path{fill:none;stroke:light-dark(rgb(255 255 255/.75),rgb(255 255 255/.2));stroke-width:3;stroke-linecap:round}
+.drop{position:absolute;width:176px;margin:0 0 0 -88px;text-align:center;padding:0;translate:0 -50%;animation:bob 7s ease-in-out infinite alternate;animation-delay:calc(var(--n)*-1.3s);user-select:none}
+.drop i{display:grid;place-content:center;width:var(--s);height:var(--s);margin:0 auto 10px;border-radius:50%;color:#fff;font-style:normal;background:radial-gradient(circle at 32% 24%,rgb(255 255 255/.55),transparent 42%),linear-gradient(145deg,var(--b),var(--a) 62%);box-shadow:0 14px 30px -6px color-mix(in srgb,var(--a) 65%,transparent),inset 0 -8px 18px rgb(0 0 0/.14);transition:transform .7s var(--spring)}
+.drop:hover i{transform:scale(1.12)}.drop:active i{transform:scale(.94)}
+.drop strong{font-size:calc(var(--s)*.36);line-height:1;font-weight:700;letter-spacing:-.04em;text-shadow:0 1px 6px rgb(0 0 0/.35)}.drop small{font-size:13px;font-weight:600;text-shadow:0 1px 4px rgb(0 0 0/.45)}
+.drop span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:600;font-size:15px;line-height:1.25}
+@keyframes bob{from{transform:translateY(-6px)}to{transform:translateY(7px)}}
+.dockwrap{position:sticky;top:10px;z-index:5}.dock{padding:8px;border-radius:30px;background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(1.6);backdrop-filter:blur(22px) saturate(1.6);box-shadow:inset 0 0 0 1px var(--rim),0 14px 40px var(--shade)}
+.tabs{position:relative;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;border-radius:22px}.tabs::-webkit-scrollbar{display:none}
+.tab{position:relative;flex:1 0 auto;min-height:44px;padding:0 16px;border-radius:22px;font-weight:600;white-space:nowrap;transition:color .25s}.tab.active{color:#fff}
+.blob{position:absolute;left:0;top:0;height:44px;border-radius:22px;background:linear-gradient(120deg,var(--a),color-mix(in srgb,var(--a) 72%,var(--b)));transition:transform .65s var(--spring),width .65s var(--spring)}
+.tools{display:flex;gap:8px;margin-top:8px}.tools>*{min-height:46px;border-radius:23px;border:0;background:light-dark(rgb(255 255 255/.75),rgb(255 255 255/.08));padding:0 18px}
+.tools input{flex:1}.tools input::placeholder{color:var(--soft);opacity:1}.tools select option{color:#111;background:#fff}
+main{padding-block:12px 80px}
+.stale{margin-top:18px;padding:14px 20px;border-radius:20px;background:light-dark(#ffe3dc,#4a1f2c)}
+#rows{view-transition-name:rows}
+.group{display:flex;align-items:baseline;gap:12px;font-size:clamp(24px,3vw,32px);font-weight:700;letter-spacing:-.035em;margin:44px 0 16px}.group small{font-size:15px;font-weight:500;letter-spacing:0;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.row{position:relative;display:flex;flex-direction:column;gap:8px;padding:22px;border-radius:28px;scroll-margin-top:160px;overflow:hidden;
+  background:radial-gradient(130% 90% at 100% 0,color-mix(in srgb,var(--b) 30%,transparent),transparent 62%),radial-gradient(90% 80% at 0 100%,color-mix(in srgb,var(--a) 9%,transparent),transparent 70%),var(--card);
+  box-shadow:0 1px 2px var(--shade),0 12px 30px -12px var(--shade);transition:transform .6s var(--spring),box-shadow .3s}
+.row:hover{transform:translateY(-4px);box-shadow:0 1px 2px var(--shade),0 24px 44px -14px color-mix(in srgb,var(--a) 38%,transparent)}
+.row.hit{animation:hit 1.3s var(--spring)}@keyframes hit{0%{transform:scale(.94)}45%{transform:scale(1.03)}}
+.when{display:flex;align-items:center;gap:10px;min-height:44px}.when b{font-size:26px;letter-spacing:-.04em;line-height:1;font-weight:700;color:light-dark(color-mix(in srgb,var(--a) 78%,#1d1533),color-mix(in srgb,var(--b) 80%,#fff))}
+.when span{color:var(--soft);font-size:14px;line-height:1.3}
+.star{margin:-6px -8px 0 auto;width:44px;height:44px;border-radius:50%;font-size:22px;line-height:1;color:var(--soft);transition:transform .6s var(--spring)}.star:hover{transform:scale(1.2) rotate(12deg)}.star[aria-pressed=true]{color:light-dark(#d97a00,#ffd447)}
+.row h3{font-size:19px;line-height:1.25;letter-spacing:-.02em;font-weight:650}.org{font-weight:600;font-size:15px;color:var(--soft)}.note{font-size:15px;color:var(--soft);overflow-wrap:anywhere}
+.act{display:flex;gap:8px;margin-top:auto;padding-top:8px}
+.apply{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:22px;color:#fff;font-weight:650;text-decoration:none;background:linear-gradient(120deg,color-mix(in srgb,var(--a) 88%,#1d1533),color-mix(in srgb,var(--a) 82%,#1d1533));transition:transform .5s var(--spring)}.apply:hover{transform:scale(1.05)}.apply:active,.mini:active{transform:scale(.95)}
+.mini{min-height:44px;padding:0 16px;border-radius:22px;font-weight:600;font-size:15px;background:light-dark(rgb(29 21 51/.06),rgb(255 255 255/.09));transition:transform .5s var(--spring)}.mini[aria-pressed=true]{background:light-dark(#d9f6e4,#1d4a35)}
+.quiet .row{padding:18px 22px}.empty{padding:64px 0;font-size:20px;color:var(--soft)}
+.count{margin-top:26px;color:var(--soft)}
+dialog{margin:auto 0 0 auto;width:min(620px,100vw);height:100dvh;max-height:none;max-width:none;border:0;padding:28px clamp(20px,5vw,44px) 60px;overflow-y:auto;color:var(--ink);background:radial-gradient(90% 40% at 100% 0,light-dark(#ffd0dd,#4b2164),transparent),radial-gradient(80% 40% at 0 20%,light-dark(#d9ccff,#1c3767),transparent),var(--card);border-radius:36px 0 0 36px;transition:translate .7s var(--spring),overlay .7s allow-discrete,display .7s allow-discrete;translate:100% 0}
+dialog[open]{translate:0 0}@starting-style{dialog[open]{translate:100% 0}}dialog::backdrop{background:rgb(29 18 56/.35)}
+dialog .pill{position:sticky;top:0;float:right}dialog h3{font-size:30px;line-height:1.1;letter-spacing:-.04em;margin-bottom:18px}dialog h4{font-size:18px;margin:24px 0 6px;letter-spacing:-.02em}dialog p{margin-bottom:10px;overflow-wrap:anywhere}
+footer{padding-block:26px 50px;color:var(--soft);font-size:15px}
+@media(max-width:640px){.flow{height:300px}.bar .pill{padding:0 15px}.tools select{flex:0 0 132px;padding:0 12px}.bar b{line-height:1.15}.dock{border-radius:26px}.row{scroll-margin-top:160px}dialog{border-radius:0}}
+@media(prefers-reduced-motion:reduce){*,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-
-<header class="top">
-  <div class="brand">
-    <div class="eyebrow">✦ 2026 → 2027 · Every door currently ajar</div>
-    <h1>The Opportunity <em>Almanac</em></h1>
-    <p>Internships, research seats, fellowships, hackathons, championships and women-in-tech programs — everything upcoming, with real countdowns. Most doors close quietly weeks before their printed dates; walk through early.</p>
+<header class="sky">
+  <div class="still"></div>
+  <canvas aria-hidden="true" data-fluid="#ffd9bd,#ffa9c4,#bda8ff,#92d8ff,#ffe59a" data-fluid-dark="#1b1140,#5d2380,#0f4f78,#a33268,#2b2a86"></canvas>
+  <div class="in">
+    <div class="bar"><b>Opportunity Radar</b><button class="pill" id="briefToggle" type="button" aria-haspopup="dialog">Prep notes</button><a class="pill" href="deadlines.ics" id="calendar">Calendar</a></div>
+    <h1 id="headline">What closes next</h1>
+    <p class="lead" id="nextdep">Internships, research, fellowships and hackathons, with live countdowns.</p>
   </div>
-  <div class="tonight">
-    <div class="lbl">Right now</div><div class="val" id="clock">—</div>
-    <div class="lbl">Next to close</div><div class="val next" id="nextdep">—</div>
-  </div>
+  <div class="river" id="river" tabindex="0" role="group" aria-label="Next deadlines, soonest first"><div class="flow" id="flow"></div></div>
 </header>
-
-<div class="stale" id="stale" hidden></div>
-<nav class="tabs" id="tabs" aria-label="Category"></nav>
-
-<div class="toolbar">
-  <input class="search" id="search" type="text" placeholder="Search the almanac — try 'quant', 'remote', 'outreachy'…" aria-label="Search opportunities">
-  <div class="views"><select id="view" aria-label="Show">
-    <option value="live">Still open</option><option value="week">Closing in 7 days</option><option value="saved">Saved</option><option value="applied">Applied</option><option value="closed">Closed</option>
-  </select></div>
-  <button class="brief-btn" id="briefToggle" aria-expanded="false" aria-controls="brief">✦ Prep notes</button>
-  <a class="brief-btn" style="text-decoration:none" href="deadlines.ics" id="calendar">✦ Calendar</a>
+<div class="in">
+  <div class="stale" id="stale" hidden></div>
 </div>
-
-<div class="legend">
-  <span><span class="dot" style="background:var(--sage)"></span>Open — more than 5 days</span>
-  <span><span class="dot" style="background:var(--gold)"></span>Closing soon — ≤5 days</span>
-  <span><span class="dot" style="background:var(--coral)"></span>Last day — ≤24 hrs</span>
-  <span><span class="dot" style="background:var(--lilac)"></span>Rolling — no fixed date, apply now</span>
-  <span>EST. — projected from last cycle; verify on the link</span>
-</div>
-
-<main>
-  <div class="brief" id="brief"></div>
-  <div class="rowhead"><span>Opportunity</span><span>Host</span><span>Closes</span><span>Time left</span><span>Status</span><span></span></div>
+<div class="in dockwrap"><div class="dock">
+  <nav class="tabs" id="tabs" aria-label="Category"><span class="blob all" id="blob"></span></nav>
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search, for example remote or CERN" aria-label="Search opportunities">
+    <select id="view" aria-label="Show"><option value="live">Still open</option><option value="week">Closing in 7 days</option><option value="saved">Saved</option><option value="applied">Applied</option><option value="closed">Closed, may return</option></select>
+  </div>
+</div></div>
+<main class="in">
   <div id="rows"></div>
-  <div class="count" id="count" aria-live="polite"></div>
+  <p class="count" id="count" aria-live="polite"></p>
 </main>
-
-<footer>
-  Dates marked EST. are projected from the previous cycle. Confirm on the application page before planning around one. Saved and applied marks stay in this browser. <span id="updated"></span>
-</footer>
-
+<footer class="in"><p>A date marked “estimated” is a guess from the last round, so check the official page before you plan around it. Saved and applied marks stay in this browser. <span id="updated"></span></p></footer>
+<dialog id="brief" aria-label="Prep notes"><form method="dialog"><button class="pill">Close</button></form><div id="briefText"></div></dialog>
 <script src="data.js"></script>
+<script src="fluid.js"></script>
 <script>
 const SECTIONS=[
- {key:"all",label:"Everything"},
- {key:"tech",label:"Tech & open source"},
- {key:"quant",label:"Quant & finance"},
- {key:"research",label:"Research labs"},
- {key:"fellowship",label:"AI fellowships"},
- {key:"hackathon",label:"Hackathons"},
- {key:"women",label:"For women"},
- {key:"startup",label:"Startups & confs"}
+ {key:"all",label:"Everything"},{key:"tech",label:"Tech"},{key:"quant",label:"Quant"},{key:"research",label:"Research"},
+ {key:"fellowship",label:"AI fellowships"},{key:"hackathon",label:"Hackathons"},{key:"women",label:"For women"},{key:"startup",label:"Startups"}
 ];
 
 const BRIEFS={
-all:`<h3>How to read this almanac</h3>
-<p>Rolling admissions is the whole game: most seats are gone weeks before printed deadlines, so treat every OPEN date as the real deadline. Apply within the first week a posting goes live. Keep one spreadsheet: company, date applied, status, next step.</p>
+all:`<h3>How to use this board</h3>
+<p>Many programmes fill seats as applications arrive, so most are gone weeks before the printed deadline. Treat the opening date as the real one. Apply within the first week a posting goes live. Keep one spreadsheet: company, date applied, status, next step.</p>
 <h4>Foundation for everything (start this week)</h4>
-<p>1) Resume: use Jake's Resume template (search "Jake's resume LaTeX" — a free Overleaf template that machine screeners parse cleanly). One page, single column. 2) One shipped project with real users beats three tutorials — deploy something and put the link on the resume. 3) A clean GitHub profile: pin 2 repos with good READMEs. 4) LinkedIn: photo, headline "CS @ BITS Pilani '30 · builder of X", and connect with BITS seniors at every target firm — referrals are how most resumes get read.</p>`,
-tech:`<h3>Prep notes — tech, open source & competitive programming</h3>
-<h4>Timeline</h4><p>Wave 1 opens Jul–Oct 2026 (Amazon first, Google STEP ~Sep–Oct with a 2–4 week window, NVIDIA Ignite only Oct 6–19). Wave 2 (most mid-size firms) Nov 2026–Feb 2027. Startups Mar–May 2027. Meanwhile 2026 itself: MLH Fellowship closes this month, LFX in August, ICPC/Hacker Cup registration through September, Hacktoberfest and IEEEXtreme in October, Advent of Code in December.</p>
-<h4>DSA prep, from scratch</h4><p>You already do Codeforces — that's 80% of the battle. Add interview-pattern practice: NeetCode 150 (neetcode.io — free video solutions grouped by pattern), then LeetCode company-tagged lists. Target: comfortable with LC-medium in 25 min while talking out loud.</p>
-<h4>Projects & fundamentals</h4><p>build-your-own-x on GitHub (rebuild a database/shell/interpreter — instant depth in interviews). CS50 (free, Harvard) if any fundamentals feel shaky. Ship one AI-flavored app with users — recruiters now explicitly scan for AI-tool fluency, and Google/Meta even allow AI assistants in some interviews.</p>
-<h4>Early-ID programs built for 1st/2nd years</h4><p>Google STEP, Microsoft Explore, NVIDIA Ignite, Amazon Propel, MongoDB Next in Tech, Duolingo Thrive, SPARX. These exist precisely because you have no experience yet — most students don't know they exist. Apply to all you're eligible for.</p>`,
-quant:`<h3>Prep notes — quant & finance</h3>
-<h4>Timeline</h4><p>Every top firm (Jane Street, Citadel, HRT, Optiver, SIG, DE Shaw, Two Sigma) opens Aug 2026 and most offers are signed by Dec 2026–Jan 2027. Citadel is live right now. Apply to 5–8 firms — the prep overlaps completely. Meanwhile: WorldQuant BRAIN is open to you today, the IQC and IMC Prosperity contests run early 2027, and Citadel datathons invite year-round.</p>
-<h4>The canon, in order</h4><p>1) Probability first: Harvard Stat 110 (Blitzstein, free on YouTube) or MIT 6.041. 2) "A Practical Guide to Quantitative Finance Interviews" by Xinfeng Zhou — the green book. Budget 6–8 weeks; cramming is detectable. 3) "Fifty Challenging Problems in Probability" (Mosteller) for brainteasers. 4) Heard on the Street (Crack) for breadth.</p>
-<h4>Daily drills</h4><p>Zetamac (arithmetic-speed game at zetamac.com) 30 min/day — target 30+ on the 2-minute default; this alone decides Optiver/SIG online tests. Brainteasers: brainstellar.com (free). Mock questions: openquant.co and quantguide.io. Your Codeforces habit directly feeds the coding rounds — firms like HRT weight competitive programming heavily.</p>
+<p>1) Resume: use Jake's Resume template (search "Jake's resume LaTeX", a free Overleaf template that machine screeners parse cleanly). One page, single column. 2) One shipped project with real users beats three tutorials, deploy something and put the link on the resume. 3) A clean GitHub profile: pin 2 repos with good READMEs. 4) LinkedIn: photo, headline "CS @ BITS Pilani '30 · builder of X", and connect with BITS seniors at every target firm, referrals are how most resumes get read.</p>`,
+tech:`<h3>Prep notes: tech, open source & competitive programming</h3>
+<h4>Timeline</h4><p>The big companies open from July to October: Amazon first, then Google STEP around September with a two to four week window, and NVIDIA Ignite in October. Mid-size firms hire from November to February, and startups from March to May. For Google Summer of Code 2027, organisations are announced on 18 February and proposals run 15 to 30 March. LFX and the MLH Fellowship take a new group every term. ICPC and Hacker Cup are in autumn, Hacktoberfest and IEEEXtreme in October, Advent of Code in December.</p>
+<h4>DSA prep, from scratch</h4><p>You already do Codeforces, that's 80% of the battle. Add interview-pattern practice: NeetCode 150 (neetcode.io, free video solutions grouped by pattern), then LeetCode company-tagged lists. Target: comfortable with LC-medium in 25 min while talking out loud.</p>
+<h4>Projects & fundamentals</h4><p>build-your-own-x on GitHub (rebuild a database/shell/interpreter, instant depth in interviews). CS50 (free, Harvard) if any fundamentals feel shaky. Ship one AI-flavored app with users, recruiters now explicitly scan for AI-tool fluency, and Google/Meta even allow AI assistants in some interviews.</p>
+<h4>Early-ID programs built for 1st/2nd years</h4><p>Google STEP, Microsoft Explore, NVIDIA Ignite, Amazon Propel, MongoDB Next in Tech, Duolingo Thrive, SPARX. These exist precisely because you have no experience yet, most students don't know they exist. Apply to all you're eligible for.</p>`,
+quant:`<h3>Prep notes: quant & finance</h3>
+<h4>Timeline</h4><p>Every top firm (Jane Street, Citadel, HRT, Optiver, SIG, DE Shaw, Two Sigma) opens around August, and most offers are signed by December or January. So early 2027 is for practice, ready for August. Then apply to 5–8 firms, the prep overlaps completely. WorldQuant BRAIN is open now. Its championship opened in March last year, and IMC Prosperity ran in April.</p>
+<h4>The canon, in order</h4><p>1) Probability first: Harvard Stat 110 (Blitzstein, free on YouTube) or MIT 6.041. 2) "A Practical Guide to Quantitative Finance Interviews" by Xinfeng Zhou, the green book. Budget 6–8 weeks; cramming is detectable. 3) "Fifty Challenging Problems in Probability" (Mosteller) for brainteasers. 4) Heard on the Street (Crack) for breadth.</p>
+<h4>Daily drills</h4><p>Zetamac (arithmetic-speed game at zetamac.com) 30 min/day, target 30+ on the 2-minute default; this alone decides Optiver/SIG online tests. Brainteasers: brainstellar.com (free). Mock questions: openquant.co and quantguide.io. Your Codeforces habit directly feeds the coding rounds, firms like HRT weight competitive programming heavily.</p>
 <h4>Realism</h4><p>Citadel's acceptance rate is ~0.4%. The hedge: WorldQuant BRAIN has zero gatekeeping, India prop shops (Graviton/Quadeye/AlphaGrep) recruit on CP ratings, and a strong 2nd-year Codeforces rating is a legitimate signal these firms actually scout.</p>`,
-research:`<h3>Prep notes — research labs & cold-emailing professors</h3>
-<h4>The cold-email playbook (AI + neuroscience)</h4><p>Cold emails run &lt;5% response rates when generic — here's how to not be generic. Finding targets: csrankings.org (filter by "Artificial Intelligence" + country), then each professor's lab page — many literally have an "openings / join us" page saying whether they take remote undergrad interns. For neuroscience: Neuromatch's mentor network, janelia.org, and Google Scholar → search a topic → click authors → lab sites. Also search "[topic] lab openings undergraduate remote" — labs that want help say so.</p>
-<h4>The email itself</h4><p>Subject: "Undergrad interested in [their specific 2025/26 paper topic]". Body, 5 sentences max: who you are (CS @ BITS Pilani), ONE specific thing about their recent paper (proves you read it), one thing you've built that's relevant (link), the ask ("any remote research tasks I could contribute to, unpaid is fine"), attach 1-page resume. Send Tue–Thu morning their time. Follow up once after 7 days. Send 30, expect 2–4 replies — it's a volume + specificity game.</p>
-<h4>Skill floor before emailing</h4><p>Karpathy's "Neural Networks: Zero to Hero" (free YouTube — build GPT from scratch), fast.ai Practical Deep Learning, then Stanford CS231n (vision) or CS224n (NLP) lecture series, all free. Reading papers: S. Keshav's "How to Read a Paper" 3-pass method; find papers via paperswithcode.com. For neuro: Neuromatch's entire curriculum is free online year-round even outside the July course.</p>
-<h4>Structured remote programs</h4><p>Neuromatch (Feb–Mar apps), MITACS (Aug–Sep, for Canada summer), NTU India Connect (winter intake ~Sep), SPAR and ML Collective (rolling, remote). IAS SRFP places you inside Indian neuroscience labs (IISc CNS, NBRC) — realistic and excellent for a 1st/2nd-year.</p>`,
-fellowship:`<h3>Prep notes — AI research fellowships</h3>
-<h4>Ladder for someone starting now</h4><p>Year 1: ARENA curriculum (arena-resources on GitHub — free, hands-on transformers + RL + interpretability, the de-facto alignment bootcamp syllabus), Neel Nanda's "Getting started in mechanistic interpretability" guide (neelnanda.io), and replicate one paper end-to-end. Year 1–2: SPAR, AI Safety Camp, or an ML Collective project → a public writeup or arXiv preprint. Year 2+: MATS, Cohere Scholars, Fatima Fellowship. Anthropic Fellows is the top rung — no PhD required but expects strong engineering evidence.</p>
+research:`<h3>Prep notes: research labs & cold-emailing professors</h3>
+<h4>The cold-email playbook (AI + neuroscience)</h4><p>Cold emails run &lt;5% response rates when generic, here's how to not be generic. Finding targets: csrankings.org (filter by "Artificial Intelligence" + country), then each professor's lab page, many literally have an "openings / join us" page saying whether they take remote undergrad interns. For neuroscience: Neuromatch's mentor network, janelia.org, and Google Scholar → search a topic → click authors → lab sites. Also search "[topic] lab openings undergraduate remote", labs that want help say so.</p>
+<h4>The email itself</h4><p>Subject: "Undergrad interested in [topic of a recent paper of theirs]". Body, 5 sentences max: who you are (CS @ BITS Pilani), ONE specific thing about their recent paper (proves you read it), one thing you've built that's relevant (link), the ask ("any remote research tasks I could contribute to, unpaid is fine"), attach 1-page resume. Send Tue–Thu morning their time. Follow up once after 7 days. Send 30, expect 2–4 replies, it's a volume + specificity game.</p>
+<h4>Skill floor before emailing</h4><p>Karpathy's "Neural Networks: Zero to Hero" (free YouTube, build GPT from scratch), fast.ai Practical Deep Learning, then Stanford CS231n (vision) or CS224n (NLP) lecture series, all free. Reading papers: S. Keshav's "How to Read a Paper" 3-pass method; find papers on arXiv and Semantic Scholar. For neuro: Neuromatch's entire curriculum is free online year-round even outside the July course.</p>
+<h4>Structured remote programs</h4><p>Closing in January 2027: SPAR on the 13th, JNCASR on the 15th, CERN on the 21st. Amgen Scholars at Tokyo closes on 1 February. Neuromatch takes applications from 10 February to 17 March. MITACS (Canada) opens in August, the Indian Academies fellowship closes in November, and EPFL and ETH close around December.</p>`,
+fellowship:`<h3>Prep notes: AI research fellowships</h3>
+<h4>Ladder for someone starting now</h4><p>Year 1: ARENA curriculum (arena-resources on GitHub, free, hands-on transformers + RL + interpretability, the de-facto alignment bootcamp syllabus), Neel Nanda's "Getting started in mechanistic interpretability" guide (neelnanda.io), and replicate one paper end-to-end. Year 1–2: SPAR, AI Safety Camp, or an ML Collective project → a public writeup or arXiv preprint. Year 2+: MATS, Cohere Scholars, Fatima Fellowship. Anthropic Fellows is the top rung, no PhD required but expects strong engineering evidence.</p>
 <h4>Where fellowships get announced</h4><p>aisafety.com/events-and-training (live directory), the Alignment Forum, and each lab's careers page. Most cycles: applications ~2–4 months before cohort start, decided fast.</p>
 <h4>What applications actually score</h4><p>Reviewers weight demonstrated research output over GPA: a well-scoped project, clean code, clear writeup. One finished, public, honest replication beats five half-projects.</p>`,
-hackathon:`<h3>Prep notes — hackathons</h3>
-<h4>Where to watch</h4><p>Devfolio + Unstop (India, everything drops here first), MLH 2027 season calendar (global + digital), Devpost (online, sponsor-prize heavy). HackMIT 2026 closed July 4 — calendar June 2027 for the next one. October is the dense month: Hacktoberfest, ETHIndia apps, IEEEXtreme.</p>
-<h4>Winning playbook</h4><p>Pre-build your boilerplate: a Next.js + Firebase/Supabase starter you can clone, so hour 1 is features not setup. Demo &gt; code: judges see 3 minutes, so rehearse the pitch and lead with the problem. Use sponsor APIs deliberately — sponsor prizes have 10x less competition than the grand prize. Team of 3–4 with one designer beats 4 backend devs.</p>
-<h4>Why bother (1st year)</h4><p>Hackathon wins are legal resume filler when you have no internships, they feed the "projects" section, and Indian corporate hackathons (Flipkart GRiD, Amazon HackOn, Myntra HackerRamp) hand out PPIs — actual internship offers — to finalists.</p>`,
-women:`<h3>Prep notes — opportunities for women</h3>
-<h4>Do these first (free or urgent)</h4><p>Join Rewriting the Code today — free, 40K+ members, private job board + referrals. Myntra HackerRamp registration typically closes late July — check Unstop this week. Amazon WoW registration (Jul–Sep) is the single highest-leverage India pipeline for women engineering students: it feeds directly into Amazon internships. Outreachy's December cohort (US$7,000, fully remote open-source) opens applications around August.</p>
-<h4>The scholarship stack</h4><p>Adobe India WIT (tuition + internship + GHC India trip, ~Sep–Oct), Generation Google APAC (~Dec), TalentSprint WE by Google (1st/2nd years exactly). GHC India in Bengaluru is a genuine hiring floor — companies interview on-site; student rates + scholarships exist.</p>
+hackathon:`<h3>Prep notes: hackathons</h3>
+<h4>Where to watch</h4><p>Devfolio + Unstop (India, everything drops here first), MLH 2027 season calendar (global + digital), Devpost (online, sponsor-prize heavy). January 2027 is busy in India: KAIROS, Quantumard and Hackcelerate are all open. HackMIT usually closes in early July, and October has Hacktoberfest and IEEEXtreme.</p>
+<h4>Winning playbook</h4><p>Pre-build your boilerplate: a Next.js + Firebase/Supabase starter you can clone, so hour 1 is features not setup. Demo &gt; code: judges see 3 minutes, so rehearse the pitch and lead with the problem. Use sponsor APIs deliberately, sponsor prizes have 10x less competition than the grand prize. Team of 3–4 with one designer beats 4 backend devs.</p>
+<h4>Why bother (1st year)</h4><p>Hackathon wins are legal resume filler when you have no internships, they feed the "projects" section, and Indian corporate hackathons (Flipkart GRiD, Amazon HackOn, Myntra HackerRamp) hand out PPIs, actual internship offers, to finalists.</p>`,
+women:`<h3>Prep notes: opportunities for women</h3>
+<h4>Do these first (free or urgent)</h4><p>Join Rewriting the Code today, free, 40K+ members, private job board + referrals. Grace Hopper Celebration India is on 20 to 22 January 2027 in Bengaluru. Outreachy (US$7,000, fully remote open source) opens its first applications in February for the May group, and in August for December. Amazon WoW registration (July to September) leads straight to Amazon internships. Myntra HackerRamp usually closes in late July.</p>
+<h4>The scholarship stack</h4><p>Adobe India WIT (tuition + internship + GHC India trip, ~Sep–Oct), Generation Google APAC (closed in August last time), TalentSprint WE by Google (1st/2nd years exactly). GHC India is a real hiring floor, with a first day just for people under 25.</p>
 <h4>Contest → offer pipelines (India)</h4><p>TechGig Geek Goddess (~Sep), Walmart CodeHers (~Dec–Jan), Flipkart Runway (~Jan–Feb): women-only contests where finalists get interviews or PPOs directly. Lower competition than open contests, same prize.</p>
 <h4>Quant/finance women's pipelines</h4><p>HRT Women in Trading & Tech (built for 1st/2nd years), Goldman Sachs women's summits, D. E. Shaw Ascender (India), Jane Street's women-focused events, Citadel's women's datathons via Correlation One. These are lower-competition side doors into the exact firms in the Quant chapter.</p>`,
-startup:`<h3>Prep notes — startups, accelerators & conferences</h3>
+startup:`<h3>Prep notes: startups, accelerators & conferences</h3>
 <h4>Realistic now</h4><p>YC Startup School (free, self-paced, no admission), Z Fellows (rolling, young technical founders), campus E-Cell events, and building in public. YC itself and Neo are the bar to build toward.</p>
-<h4>Conferences without money</h4><p>Volunteer: NeurIPS (Dec 2026) / ICML / ICLR student volunteers get free registration (apps ~3 months pre-event); GHC India scholarships; ETHIndia-style events fund travel for accepted hackers. Never pay full conference price as a student — there is always a scholarship/volunteer route.</p>`};
+<h4>Conferences without money</h4><p>Volunteer: NeurIPS (December), ICML and ICLR student volunteers get free registration (apps ~3 months pre-event); GHC India scholarships; ETHIndia-style events fund travel for accepted hackers. Never pay full conference price as a student, there is always a scholarship/volunteer route.</p>`};
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
@@ -198,78 +155,112 @@ function toggle(id,what){
   if(m.saved||m.applied)marks[id]=m;else delete marks[id];
   try{localStorage.setItem(KEY,JSON.stringify(marks))}catch{}
 }
+// The list melts from one state to the next where the browser can do it.
+const melt=fn=>document.startViewTransition&&!matchMedia("(prefers-reduced-motion:reduce)").matches?document.startViewTransition(fn):fn();
 
 SECTIONS.forEach(s=>{
-  const b=document.createElement("button");b.className="tab";b.dataset.key=s.key;b.textContent=s.label;
-  b.onclick=()=>{cur=s.key;render()};
+  const b=document.createElement("button");b.className="tab";b.type="button";b.dataset.key=s.key;b.textContent=s.label;
+  b.onclick=()=>{cur=s.key;slide();b.scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"});melt(render)};
   $("tabs").appendChild(b);
 });
+function slide(){
+  document.querySelectorAll(".tab").forEach(t=>{const on=t.dataset.key===cur;t.classList.toggle("active",on);t.setAttribute("aria-pressed",on);
+    if(on){$("blob").className="blob "+cur;$("blob").style.width=t.offsetWidth+"px";$("blob").style.transform=`translateX(${t.offsetLeft}px)`}});
+}
+new ResizeObserver(slide).observe($("tabs"));document.fonts?.ready.then(slide);
 $("search").value=q;
 $("search").addEventListener("input",e=>{q=e.target.value;render()});
-$("view").addEventListener("change",e=>{view=e.target.value;render()});
-$("briefToggle").onclick=e=>e.currentTarget.setAttribute("aria-expanded",String($("brief").classList.toggle("open")));
+$("view").addEventListener("change",e=>{view=e.target.value;melt(render)});
+$("briefToggle").onclick=()=>{$("briefText").innerHTML=BRIEFS[cur];$("brief").showModal()};
+$("brief").addEventListener("click",e=>{if(e.target===$("brief"))$("brief").close()});
 $("rows").addEventListener("click",e=>{
   const b=e.target.closest("[data-mark]");if(!b)return;
   toggle(b.dataset.id,b.dataset.mark);render();
-  document.querySelector(`[data-mark="${b.dataset.mark}"][data-id="${CSS.escape(b.dataset.id)}"]`)?.focus();
+  document.querySelector(`[data-mark="${b.dataset.mark}"][data-id="${CSS.escape(b.dataset.id)}"]`)?.focus({preventScroll:true});
 });
 
 // Deadlines mean the end of that day in India, wherever the reader is.
 const closes=o=>new Date(o.deadline+"T23:59:59+05:30");
-function status(o){
-  if(!o.deadline)return{cls:"c-roll",txt:"Rolling",days:Infinity};
-  const days=(closes(o)-new Date())/864e5;
-  if(days<0)return{cls:"c-gone",txt:"Closed",days:-1};
-  if(days<=1)return{cls:"c-last",txt:"Last day",days};
-  if(days<=5)return{cls:"c-soon",txt:"Closing soon",days};
-  return{cls:"c-open",txt:"Open",days};
-}
+const daysLeft=o=>o.deadline?(closes(o)-new Date())/864e5:Infinity;
 function left(days){
-  if(days===Infinity)return"—";if(days<0)return"passed";
   const d=Math.floor(days),h=Math.floor((days-d)*24);
-  return d>0?`${d}d ${h}h`:h>0?`${h} hours`:"under an hour";
+  return d>1?`${d} days`:d===1?`1 day ${h} h`:h>0?`${h} hours`:"Under an hour";
 }
-const fmt=d=>new Date(d+"T12:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
+const day=(d,o)=>new Date(d+"T12:00:00").toLocaleDateString("en-IN",o);
+const fmt=d=>day(d,{day:"numeric",month:"short",year:"numeric"});
 const VIEWS={
-  live:(o,s)=>s.days>=0,week:(o,s)=>s.days>=0&&s.days<=7,closed:(o,s)=>s.days<0,
+  live:(o,s)=>s>=0,week:(o,s)=>s>=0&&s<=7,closed:(o,s)=>s<0,
   saved:o=>marks[o.id]?.saved,applied:o=>marks[o.id]?.applied
 };
-function row({o,s}){
-  const m=marks[o.id]||{},gone=s.days<0;
-  // A closed yearly programme usually comes back around the same time.
-  const next=gone&&!o.confirmed?`<span class="dl-est">may return ~${new Date(o.deadline+"T12:00:00").toLocaleDateString("en-IN",{month:"short"})} ${+o.deadline.slice(0,4)+1}</span>`:"";
-  return`<div class="row">
-    <div class="op-cell"><button class="star" data-mark="saved" data-id="${esc(o.id)}" aria-pressed="${!!m.saved}" aria-label="Save ${esc(o.title)}">${m.saved?"★":"☆"}</button><span class="op-name">${esc(o.title)}</span><span class="op-note">${esc(o.note)}</span></div>
-    <span class="op-org">${esc(o.org)}</span>
-    <span class="dl">${o.deadline?fmt(o.deadline):"open / rolling"}${o.confirmed?"":'<span class="dl-est">est. — verify</span>'}${next}</span>
-    <span class="cdown">${left(s.days)}</span>
-    <span><span class="chip ${s.cls}">${s.txt}</span></span>
-    <span class="act"><a class="apply" href="${/^https?:/.test(o.url)?esc(o.url):"#"}" target="_blank" rel="noopener">${gone?"Visit ↗":"Apply ↗"}</a>
-    <button class="mini" data-mark="applied" data-id="${esc(o.id)}" aria-pressed="${!!m.applied}">${m.applied?"✓ Applied":"Mark applied"}</button></span>
-  </div>`;
+function when({o,s}){
+  if(s===Infinity)return`<b>Open</b><span>No fixed date</span>`;
+  if(s<0)return`<b>Closed</b><span>${fmt(o.deadline)}${o.confirmed?"":`<br>may return around ${day(o.deadline,{month:"long"})}`}</span>`;
+  return`<b>${left(s)}</b><span>${fmt(o.deadline)}${o.confirmed?"":"<br>estimated"}</span>`;
+}
+function row(x){
+  const {o,s}=x,m=marks[o.id]||{};
+  return`<article class="row ${o.section}" id="o-${esc(o.id)}">
+    <div class="when">${when(x)}<button type="button" class="star" data-mark="saved" data-id="${esc(o.id)}" aria-pressed="${!!m.saved}" aria-label="Save ${esc(o.title)}">${m.saved?"★":"☆"}</button></div>
+    <h3>${esc(o.title)}</h3><p class="org">${esc(o.org)}</p><p class="note">${esc(o.note)}</p>
+    <div class="act"><a class="apply" href="${/^https?:/.test(o.url)?esc(o.url):"#"}" target="_blank" rel="noopener">${s<0?"Visit page":"Open page"}</a>
+    <button type="button" class="mini" data-mark="applied" data-id="${esc(o.id)}" aria-pressed="${!!m.applied}">${m.applied?"✓ Applied":"Mark applied"}</button></div>
+  </article>`;
+}
+function groupOf({o,s}){
+  if(s<0)return"Closed";
+  if(s===Infinity)return o.id.startsWith("scr-")?"New internship posts":"Open any time";
+  return s<=7?"This week":day(o.deadline,{month:"long",year:"numeric"});
 }
 function render(){
-  document.querySelectorAll(".tab").forEach(t=>{const on=t.dataset.key===cur;t.classList.toggle("active",on);t.setAttribute("aria-pressed",on)});
-  $("brief").innerHTML=BRIEFS[cur];
   const words=q.toLowerCase().split(/\s+/).filter(Boolean);
-  const all=DATA.map(o=>({o,s:status(o)}));
+  const all=DATA.map(o=>({o,s:daysLeft(o)}));
   const list=all.filter(({o,s})=>(cur==="all"||o.section===cur)&&VIEWS[view](o,s)
     &&words.every(w=>`${o.title} ${o.org} ${o.note||""}`.toLowerCase().includes(w)));
-  list.sort((a,b)=>view==="closed"?b.o.deadline.localeCompare(a.o.deadline):(a.s.days<0)-(b.s.days<0)||(a.s.days===b.s.days?0:a.s.days-b.s.days));
-  $("rows").innerHTML=list.map(row).join("")||`<p class="empty">${{saved:"Nothing saved yet. Tap ☆ on a listing to keep it here.",applied:"Nothing marked as applied yet."}[view]||"No listings match."}</p>`;
-  $("count").textContent=`${list.length} listings · ${all.filter(x=>VIEWS.week(x.o,x.s)).length} closing within seven days`;
-  const up=all.filter(x=>x.s.days>=0&&x.s.days<Infinity).sort((a,b)=>a.s.days-b.s.days)[0];
-  $("nextdep").textContent=up?`${up.o.title} · ${left(up.s.days)}`:"—";
+  list.sort((a,b)=>view==="closed"?b.o.deadline.localeCompare(a.o.deadline):(a.s<0)-(b.s<0)||(a.s===b.s?a.o.id.startsWith("scr-")-b.o.id.startsWith("scr-"):a.s-b.s));
+  const groups=new Map();for(const x of list){const g=groupOf(x);groups.set(g,[...groups.get(g)||[],x])}
+  $("rows").innerHTML=[...groups].map(([g,xs])=>`<section><h2 class="group">${g}<small>${xs.length}</small></h2><div class="grid">${xs.map(row).join("")}</div></section>`).join("")
+    ||`<p class="empty">${{saved:"Nothing saved yet. Tap ☆ on a listing to keep it here.",applied:"Nothing marked as applied yet.",week:"Nothing closes in the next seven days."}[view]||"No listings match."}</p>`;
+  $("count").textContent=`${list.length} listing${list.length===1?"":"s"}, ${all.filter(x=>VIEWS.week(x.o,x.s)).length} closing within seven days`;
+  const up=all.filter(x=>x.s>=0&&x.s<Infinity).sort((a,b)=>a.s-b.s);
+  if(up[0])$("nextdep").textContent=`${up[0].o.title} is next, with ${left(up[0].s).toLowerCase()} left.`;
+  river(up.filter(x=>cur==="all"||x.o.section===cur).slice(0,14));
+  slide();
   const h=new URLSearchParams();if(cur!=="all")h.set("s",cur);if(q)h.set("q",q);
   history.replaceState(null,"",h.size?"#"+h:location.pathname+location.search);
+}
+
+// The next deadlines float down a river. Sooner means bigger.
+let floated="";
+function river(up){
+  $("river").hidden=!up.length;
+  const sig=up.map(x=>x.o.id+Math.floor(x.s)).join()+innerWidth;if(sig===floated)return;floated=sig;
+  const gap=192,pad=Math.max(110,(innerWidth-1180)/2+70),h=innerWidth>640?330:300,w=Math.max(innerWidth,pad*2+gap*(up.length-1));
+  const y=x=>h*.47+Math.sin(x/gap*1.45+.5)*h*.13;
+  let path="";for(let x=-20;x<=w+20;x+=24)path+=(path?"L":"M")+x+" "+(y(x)-24).toFixed(1);
+  $("flow").style.width=w+"px";
+  $("flow").innerHTML=`<svg aria-hidden="true"><path d="${path}"/></svg>`+up.map(({o,s},n)=>{const x=pad+n*gap,d=Math.floor(s);
+    return`<button type="button" class="drop ${o.section}" data-go="${esc(o.id)}" style="left:${x}px;top:${y(x).toFixed(1)}px;--n:${n};--s:${Math.round(Math.max(78,132-s*.9))}px"><i><strong>${d>0?d:Math.max(1,Math.floor(s*24))}</strong><small>${d>1?"days":d===1?"day":"hours"}</small></i><span>${esc(o.title)}</span></button>`}).join("");
+}
+{
+  const r=$("river");let from=null,start=0,moved=false,v=0;
+  r.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&!e.button){from=e.clientX;start=r.scrollLeft;moved=false;v=0}});
+  addEventListener("pointermove",e=>{if(from===null)return;const to=start-(e.clientX-from);if(Math.abs(e.clientX-from)>5){moved=true;r.classList.add("drag")}v=to-r.scrollLeft;r.scrollLeft=to});
+  addEventListener("pointerup",()=>{if(from===null)return;from=null;r.classList.remove("drag");
+    if(!matchMedia("(prefers-reduced-motion:reduce)").matches)requestAnimationFrame(function glide(){if(from!==null||Math.abs(v)<.5)return;r.scrollLeft+=v;v*=.94;requestAnimationFrame(glide)})});
+  r.addEventListener("click",e=>{
+    const b=e.target.closest("[data-go]");if(!b||moved){moved=false;return}
+    if(view!=="live"||q){view="live";q="";$("view").value=view;$("search").value="";render()}
+    const t=$("o-"+b.dataset.go);if(!t)return;
+    t.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"center"});t.classList.remove("hit");setTimeout(()=>t.classList.add("hit"),350);
+    t.querySelector("a").focus({preventScroll:true});
+  });
+  addEventListener("resize",()=>{floated="";render()});
 }
 if(META.updated){
   const age=(Date.now()-new Date(META.updated))/864e5;
   $("updated").textContent=`Updated ${new Date(META.updated).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"})}.`;
   if(age>3){$("stale").hidden=false;$("stale").textContent=`This board was last refreshed ${Math.floor(age)} days ago, so new listings may be missing.`}
 }
-function tick(){$("clock").textContent=new Date().toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"})}
-tick();setInterval(tick,10000);
 setInterval(()=>{if(!$("rows").contains(document.activeElement))render()},60000);render();
 </script>
 </body>

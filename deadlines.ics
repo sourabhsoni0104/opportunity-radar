@@ -4,7 +4,7 @@ PRODID:-//opportunity-radar//EN
 X-WR-CALNAME:Opportunity deadlines
 BEGIN:VEVENT
 UID:g-step-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Closes (estimated): Google STEP 2027 (India)
@@ -20,7 +20,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msft-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): Microsoft Internships 2027 (India)
@@ -35,7 +35,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amzn-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Closes (estimated): Amazon SDE Intern 2027 (India)
@@ -50,7 +50,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nvda-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Closes (estimated): NVIDIA Ignite 2027
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:meta-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Closes (estimated): Meta SWE Intern 2027
@@ -82,13 +82,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fk-grid@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Closes (estimated): Flipkart GRiD 8.0
 DESCRIPTION:India's biggest campus challenge → PPIs/internships. Reg. u
- sually Jul–Aug.\nhttps://unstop.com/
-URL:https://unstop.com/
+ sually Jul–Aug.\nhttps://unstop.com/hackathons
+URL:https://unstop.com/hackathons
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -97,13 +97,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gsoc-27@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20270406
-DTEND;VALUE=DATE:20270407
-SUMMARY:Closes (estimated): Google Summer of Code 2027
-DESCRIPTION:Remote\, paid\, perfect for 1st-years. Start contributing to 
- an org NOW\; proposals due ~April.\nhttps://summerofcode.withgoogle.com/
-URL:https://summerofcode.withgoogle.com/
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Closes: Google Summer of Code 2027
+DESCRIPTION:Remote\, paid and open to beginners. Proposals are accepted 1
+ 5 to 30 March\, until 11:30 PM India time. Organisations are announced o
+ n 18 February\, but pick one and start contributing before then.\nhttps:
+ //developers.google.com/open-source/gsoc/timeline
+URL:https://developers.google.com/open-source/gsoc/timeline
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -112,7 +114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:js-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Closes (estimated): Jane Street 2027 Internships (QT/QR/SWE)
@@ -128,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:optiver-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Closes (estimated): Optiver Summer 2027 (Trading & Tech)
@@ -144,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:optiver-off@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): Optiver / IMC off-cycle & winter internships 
@@ -161,7 +163,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deshaw-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Closes (estimated): D. E. Shaw India — Summer Intern 2027
@@ -176,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hrt-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): Hudson River Trading 2027 Internships
@@ -191,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gs-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Closes (estimated): Goldman Sachs 2027 Summer Analyst (India)
@@ -208,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): J.P. Morgan 2027 Summer Internship (India)
@@ -223,14 +225,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nma-cn@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
-SUMMARY:Closes (estimated): Neuromatch Academy — Computational Neurosci
- ence 2027
-DESCRIPTION:Apps open Feb 2027\, close ~mid-March\; course runs July. Inc
- ome-adjusted fees. THE entry into comp-neuro.\nhttps://neuromatch.io/com
- putational-neuroscience/
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Closes: Neuromatch Academy — Computational Neuroscience 2027
+DESCRIPTION:Applications open on 10 February 2027. The course runs 5 to 2
+ 3 July. Fees are adjusted to local income. A good way into computational
+  neuroscience.\nhttps://neuromatch.io/computational-neuroscience/
 URL:https://neuromatch.io/computational-neuroscience/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -240,13 +241,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nma-dl@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
-SUMMARY:Closes (estimated): Neuromatch Academy — Deep Learning / NeuroA
- I 2027
-DESCRIPTION:Same portal & window as comp-neuro track. Group research proj
- ect + mentor included.\nhttps://neuromatch.io/courses/
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Closes: Neuromatch Academy — Deep Learning / NeuroAI 2027
+DESCRIPTION:Same portal and dates as the computational neuroscience cours
+ e: applications open on 10 February 2027. Includes a group research proj
+ ect and a mentor.\nhttps://neuromatch.io/courses/
 URL:https://neuromatch.io/courses/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -256,7 +257,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mitacs-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Closes (estimated): MITACS Globalink Research Internship 2027 (Ca
@@ -274,7 +275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daad-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Closes (estimated): DAAD WISE 2027 (Germany)
@@ -290,29 +291,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:epfl-e3@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Closes (estimated): EPFL E3 Excellence Internship 2027
-DESCRIPTION:Paid summer research at a top-5 European CS school.\nhttps://
- www.epfl.ch/schools/ic/education/excellence-internships/
-URL:https://www.epfl.ch/schools/ic/education/excellence-internships/
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Closes: Summer@EPFL 2028
+DESCRIPTION:Three-month research fellowship in computer science\, Lausann
+ e. The 2027 round has closed\; the next deadline is 28 November 2027.\nh
+ ttps://summer.epfl.ch
+URL:https://summer.epfl.ch
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:EPFL E3 Excellence Internship 2027
+DESCRIPTION:Summer@EPFL 2028
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eth-ssrf@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes (estimated): ETH Zürich Student Summer Research Fellowshi
  p 2027
-DESCRIPTION:CS dept fellowship\, fully funded\, undergrads welcome (2 yrs
-  of study by start).\nhttps://inf.ethz.ch/studies/summer-research-fellow
- ship.html
+DESCRIPTION:Fully funded summer research in the computer science departme
+ nt\, after two years of study. Closes in mid-December each year.\nhttps:
+ //inf.ethz.ch/studies/summer-research-fellowship.html
 URL:https://inf.ethz.ch/studies/summer-research-fellowship.html
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -322,7 +324,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ias-srfp@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Closes (estimated): IAS–INSA–NASI Summer Research Fellowship 
@@ -340,45 +342,45 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:spar@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20260815
-DTEND;VALUE=DATE:20260816
-SUMMARY:Closes (estimated): SPAR — Supervised Program for Alignment Res
- earch (remote)
-DESCRIPTION:Remote\, part-time AI-safety research with a mentor. Two roun
- ds/year\; undergrad-friendly.\nhttps://sparai.org/
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Closes: SPAR\, Spring 2027 (remote AI safety research)
+DESCRIPTION:Part-time and remote\, with a mentor. The spring round also h
+ as hands-on projects that are not research. The next round opens around 
+ July.\nhttps://sparai.org/
 URL:https://sparai.org/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:SPAR — Supervised Program for Alignment Research (remote)
+DESCRIPTION:SPAR\, Spring 2027 (remote AI safety research)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mats@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:Closes (estimated): MATS — ML Alignment Theory Scholars (Winter
-  2027)
-DESCRIPTION:Mentored alignment research (Berkeley + remote streams). Apps
-  ~Oct for winter cohort.\nhttps://www.matsprogram.org/
-URL:https://www.matsprogram.org/
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Closes: MATS Summer 2027 (AI safety research)
+DESCRIPTION:Fully funded\, 1 June to 20 August 2027 in Berkeley or London
+ . USD 6\,400 a month plus housing\, meals and travel. The largest cohort
+  so far: 220 fellows.\nhttps://www.matsprogram.org/apply
+URL:https://www.matsprogram.org/apply
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:MATS — ML Alignment Theory Scholars (Winter 2027)
+DESCRIPTION:MATS Summer 2027 (AI safety research)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cohere-scholars@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Closes (estimated): Cohere Labs Scholars Program 2027
-DESCRIPTION:8-month paid\, remote-friendly research residency. No PhD nee
- ded\; unusual backgrounds welcome.\nhttps://cohere.com/research/scholars
- -program
+DESCRIPTION:Eight months\, paid and remote-friendly. No PhD needed. The p
+ age currently lists internships\, with summer applications opening in Ja
+ nuary 2027.\nhttps://cohere.com/research/scholars-program
 URL:https://cohere.com/research/scholars-program
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -388,7 +390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fatima@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Closes (estimated): Fatima Fellowship 2027 (remote)
@@ -403,7 +405,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hackmit-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:Closes: HackMIT 2026 (event Sep 19–20)
@@ -418,7 +420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sih-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Closes (estimated): Smart India Hackathon 2026
@@ -433,7 +435,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ethindia-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Closes (estimated): ETHIndia 2026 (Devfolio)
@@ -448,13 +450,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hackon-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Closes (estimated): Amazon HackOn 2026
 DESCRIPTION:Amazon's India hackathon — finalists routinely receive PPI 
- conversations. Watch Unstop for the drop.\nhttps://unstop.com/
-URL:https://unstop.com/
+ conversations. Watch Unstop for the drop.\nhttps://unstop.com/hackathons
+URL:https://unstop.com/hackathons
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -463,12 +465,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:imagine-27@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Closes (estimated): Microsoft Imagine Cup 2027
-DESCRIPTION:Global student startup/AI competition\; rounds run into sprin
- g 2027.\nhttps://imaginecup.microsoft.com/
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Closes: Microsoft Imagine Cup 2027
+DESCRIPTION:Now aimed at student and early startups\, with seven industry
+  categories. The top student startup wins USD 25\,000.\nhttps://imaginec
+ up.microsoft.com/
 URL:https://imaginecup.microsoft.com/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -478,7 +481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:genai-x@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): Google GenAI Exchange Hackathon (India)
@@ -493,7 +496,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icpc-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): ICPC 2026–27 India regionals (Amritapuri / 
@@ -510,7 +513,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aoc-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Closes: Advent of Code 2026 (Dec 1–25)
@@ -525,7 +528,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wow-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Closes (estimated): Amazon WoW 2026 (India)
@@ -541,14 +544,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:adobe-wit@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Closes (estimated): Adobe India Women-in-Technology Scholarship 2
  027
-DESCRIPTION:Covers tuition + Adobe India internship + mentor + GHC India 
- trip.\nhttps://research.adobe.com/scholarship/
-URL:https://research.adobe.com/scholarship/
+DESCRIPTION:Tuition\, an Adobe India internship and a mentor. The old sch
+ olarship page is gone and no new round has been announced\, so check Ado
+ be Research.\nhttps://research.adobe.com/
+URL:https://research.adobe.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -557,13 +561,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gen-google@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
 SUMMARY:Closes (estimated): Generation Google Scholarship 2027 (APAC)
-DESCRIPTION:USD 2\,500 + community for women in CS\, 1st/2nd years eligib
- le.\nhttps://buildyourfuture.withgoogle.com/scholarships/generation-goog
- le-scholarship-apac
+DESCRIPTION:USD 2\,500 for women in computer science across Asia-Pacific.
+  No 2027 dates yet. The 2025 round closed on 14 August and also stopped 
+ at 1\,250 applications\, so apply early.\nhttps://buildyourfuture.withgo
+ ogle.com/scholarships/generation-google-scholarship-apac
 URL:https://buildyourfuture.withgoogle.com/scholarships/generation-google
  -scholarship-apac
 BEGIN:VALARM
@@ -573,24 +578,24 @@ DESCRIPTION:Generation Google Scholarship 2027 (APAC)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ghc-india@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:Closes (estimated): Grace Hopper Celebration India 2026
-DESCRIPTION:Bengaluru\, ~November. Massive career fair — companies inte
- rview on the floor. Student scholarships available.\nhttps://ghcindia.an
- itab.org/
-URL:https://ghcindia.anitab.org/
+UID:ghci-27@opportunity-radar
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Closes: Grace Hopper Celebration India 2027 (Bengaluru)
+DESCRIPTION:20 to 22 January 2027 at KTPO\, Bengaluru. Day 1 is for peopl
+ e under 25\, with workshops and recruiters. The date shown is the first 
+ day\, so buy a pass before then.\nhttps://ghci.anitabindia.org
+URL:https://ghci.anitabindia.org
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Grace Hopper Celebration India 2026
+DESCRIPTION:Grace Hopper Celebration India 2027 (Bengaluru)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hrt-wit@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): HRT Women in Trading & Technology (early ID)
@@ -605,7 +610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deshaw-ascend@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): D. E. Shaw India — Ascender / women's progr
@@ -621,7 +626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:we-google@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes (estimated): TalentSprint WE (supported by Google)
@@ -635,23 +640,24 @@ DESCRIPTION:TalentSprint WE (supported by Google)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:yc-w27@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20260804
-DTEND;VALUE=DATE:20260805
-SUMMARY:Closes (estimated): Y Combinator Winter 2027 batch
-DESCRIPTION:Free Startup School is open anytime.\nhttps://www.ycombinator
- .com/apply
+UID:yc-p27@opportunity-radar
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Closes: Y Combinator Spring 2027 batch
+DESCRIPTION:Closes 8 PM Pacific time\, with a reply by 12 March. The batc
+ h runs March to June in San Francisco. Startup School is free at any tim
+ e.\nhttps://www.ycombinator.com/apply
 URL:https://www.ycombinator.com/apply
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:Y Combinator Winter 2027 batch
+DESCRIPTION:Y Combinator Spring 2027 batch
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:neo@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Closes (estimated): Neo Scholars 2027
@@ -666,13 +672,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tata-ic@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): Tata Imagination Challenge 2026
 DESCRIPTION:India's largest student ideathon — student track\, big priz
- e pool\, opens ~Aug–Sep.\nhttps://unstop.com/
-URL:https://unstop.com/
+ e pool\, opens ~Aug–Sep.\nhttps://unstop.com/hackathons
+URL:https://unstop.com/hackathons
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -681,7 +687,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:neurips-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): NeurIPS 2026 — student volunteer & travel g
@@ -697,7 +703,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-fellow-f26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Closes (estimated): MLH Fellowship — Fall 2026 batch
@@ -712,7 +718,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lfx-f26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:Closes (estimated): LFX Mentorship — Fall 2026 term (Sep–Nov)
@@ -727,7 +733,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hackercup-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Closes (estimated): Meta Hacker Cup 2026
@@ -743,7 +749,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieeextreme-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Closes (estimated): IEEEXtreme 20.0 (24-hour global contest)
@@ -758,7 +764,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eyantra-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Closes (estimated): e-Yantra Robotics Competition 2026–27
@@ -773,7 +779,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wq-iqc@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Closes (estimated): WorldQuant International Quant Championship 2
@@ -789,7 +795,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:imc-prosperity@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Closes (estimated): IMC Prosperity (global trading challenge)
@@ -804,25 +810,25 @@ DESCRIPTION:IMC Prosperity (global trading challenge)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ntu-ic@opportunity-radar
-DTSTAMP:20261223T073911Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:Closes (estimated): NTU India Connect Research Internship (winter
-  2026 intake)
-DESCRIPTION:2–6 month research at NTU for Indian students\; winter inta
- ke apps ~Sep. Remote options have existed.\nhttps://www.ntu.edu.sg/educa
- tion/india-connect-sg
-URL:https://www.ntu.edu.sg/education/india-connect-sg
+UID:ntu-gcf@opportunity-radar
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Closes: NTU Global Connect Fellowship 2027 (Singapore)
+DESCRIPTION:Applications run 15 January to 15 February. Two months of res
+ earch in July and August 2027 with SGD 5\,000 and housing. Only for stud
+ ents graduating in 2027 or 2028.\nhttps://www.ntu.edu.sg/about-us/global
+ /global-connect-fellowship
+URL:https://www.ntu.edu.sg/about-us/global/global-connect-fellowship
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:NTU India Connect Research Internship (winter 2026 intake)
+DESCRIPTION:NTU Global Connect Fellowship 2027 (Singapore)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aisc-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Closes (estimated): AI Safety Camp 2027 (remote)
@@ -837,7 +843,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hacktoberfest-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Closes: Hacktoberfest 2026
@@ -853,13 +859,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:myntra-hr@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Closes (estimated): Myntra HackerRamp — WeForShe 2026
 DESCRIPTION:Women-only hackathon → PPIs. Registration typically closes 
- late July — check Unstop NOW.\nhttps://unstop.com/
-URL:https://unstop.com/
+ late July — check Unstop NOW.\nhttps://unstop.com/hackathons
+URL:https://unstop.com/hackathons
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -868,7 +874,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:outreachy-dec26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:Closes (estimated): Outreachy — December 2026 cohort (remote\, 
@@ -884,13 +890,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:geekgoddess-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Closes (estimated): TechGig Geek Goddess 2026
 DESCRIPTION:India's largest women-in-tech coding competition\; hiring par
- tners interview finalists.\nhttps://www.techgig.com/geekgoddess
-URL:https://www.techgig.com/geekgoddess
+ tners interview finalists.\nhttps://www.techgig.com/
+URL:https://www.techgig.com/
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -899,7 +905,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ghc-26@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Closes (estimated): Grace Hopper Celebration 2026 (Anaheim)
@@ -915,13 +921,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:codehers-27@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes (estimated): Walmart CodeHers 2027 (India)
-DESCRIPTION:Women-only coding contest → internships/offers. Reg. usuall
- y Dec–Jan.\nhttps://unstop.com/
-URL:https://unstop.com/
+DESCRIPTION:Women-only coding contest that leads to internships and offer
+ s. Registration usually opens December to January. No 2027 date announce
+ d yet\, so watch Unstop.\nhttps://unstop.com/hackathons
+URL:https://unstop.com/hackathons
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
@@ -930,17 +937,132 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fk-runway@opportunity-radar
-DTSTAMP:20261223T073911Z
+DTSTAMP:20261223T223901Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Closes (estimated): Flipkart Runway 2027 (women)
-DESCRIPTION:Women-only challenge → SDE internship PPOs. Reg. ~Jan–Feb
- .\nhttps://unstop.com/
-URL:https://unstop.com/
+DESCRIPTION:Women-only challenge that leads to internships. Registration 
+ is usually January to February. No 2027 date announced yet.\nhttps://uns
+ top.com/hackathons
+URL:https://unstop.com/hackathons
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
 DESCRIPTION:Flipkart Runway 2027 (women)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cern-27@opportunity-radar
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Closes: CERN Summer Student Programme 2027 (Geneva)
+DESCRIPTION:Two months at CERN from 14 June 2027\, for physics\, computin
+ g and engineering students. Open to people from non-member countries suc
+ h as India. CHF 94 a day towards living costs.\nhttps://careers.cern/job
+ s/cern-summer-student-programme-2026-member-and-non-member-state/
+URL:https://careers.cern/jobs/cern-summer-student-programme-2026-member-a
+ nd-non-member-state/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CERN Summer Student Programme 2027 (Geneva)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cern-openlab-27@opportunity-radar
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Closes: CERN openlab Summer Students 2027 (Geneva)
+DESCRIPTION:The computing track at CERN\, starting 21 June 2027. Separate
+  application from the main summer programme.\nhttps://careers.cern/jobs/
+ cern-openlab-summer-student-programme-2027/
+URL:https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:CERN openlab Summer Students 2027 (Geneva)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jncasr-27@opportunity-radar
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: JNCASR Summer Research Fellowship 2027 (India)
+DESCRIPTION:Two months of research between April and July\, ₹12\,500 a 
+ month plus travel. Open to first to third year B.Tech and B.E. students.
+ \nhttps://www.jncasr.ac.in/academic/fandeprogrammes/srfp
+URL:https://www.jncasr.ac.in/academic/fandeprogrammes/srfp
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:JNCASR Summer Research Fellowship 2027 (India)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amgen-tokyo-27@opportunity-radar
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Closes: Amgen Scholars 2027\, University of Tokyo
+DESCRIPTION:Summer research for undergraduates at universities in Asia\, 
+ with travel and a stipend. Closes 3 PM Japan time\, which is 11:30 AM in
+  India. Other hosts take separate applications.\nhttps://www.u-tokyo.ac.
+ jp/en/prospective-students/amgen_program.html
+URL:https://www.u-tokyo.ac.jp/en/prospective-students/amgen_program.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Amgen Scholars 2027\, University of Tokyo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kairos-27@opportunity-radar
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Closes: KAIROS 2027 (Chennai\, 22 to 24 January)
+DESCRIPTION:48 hours\, open to engineering students across India. ₹400 
+ per team for the online round\, then ₹400 per person for the final.\nh
+ ttps://www.kairos2027.in/
+URL:https://www.kairos2027.in/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:KAIROS 2027 (Chennai\, 22 to 24 January)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:qnh-27@opportunity-radar
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Closes: Quantumard National Hackathon 2027 (online)
+DESCRIPTION:Phase 1 is free: submit an idea\, no prototype needed. Later 
+ phases have a fee.\nhttps://qnh.quantumard.com/
+URL:https://qnh.quantumard.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Quantumard National Hackathon 2027 (online)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hackcelerate-27@opportunity-radar
+DTSTAMP:20261223T223901Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Closes: Hackcelerate ’27 (Chennai\, 29 to 30 January)
+DESCRIPTION:24 hours\, teams of two to four\, ₹200 per team. Send a sli
+ de deck by the deadline to be shortlisted.\nhttps://www.hackcelerate.org
+ /
+URL:https://www.hackcelerate.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:Hackcelerate ’27 (Chennai\, 29 to 30 January)
 END:VALARM
 END:VEVENT
 END:VCALENDAR
