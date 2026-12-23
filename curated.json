@@ -7,7 +7,7 @@
   "deadline": null,
   "confirmed": true,
   "url": "https://www.google.com/about/careers/applications/jobs/results/",
-  "note": "Posting is LIVE and rolling — includes Bengaluru. Google windows close in 2–4 weeks. Apply immediately."
+  "note": "Rolling, and includes Bengaluru. Each posting stays up for only two to four weeks."
  },
  {
   "id": "g-step-27",
@@ -66,7 +66,7 @@
   "org": "Flipkart (Unstop)",
   "deadline": "2026-08-15",
   "confirmed": false,
-  "url": "https://unstop.com/",
+  "url": "https://unstop.com/hackathons",
   "note": "India's biggest campus challenge → PPIs/internships. Reg. usually Jul–Aug."
  },
  {
@@ -74,10 +74,10 @@
   "section": "tech",
   "title": "Google Summer of Code 2027",
   "org": "Google / Open source",
-  "deadline": "2027-04-06",
-  "confirmed": false,
-  "url": "https://summerofcode.withgoogle.com/",
-  "note": "Remote, paid, perfect for 1st-years. Start contributing to an org NOW; proposals due ~April."
+  "deadline": "2027-03-30",
+  "confirmed": true,
+  "url": "https://developers.google.com/open-source/gsoc/timeline",
+  "note": "Remote, paid and open to beginners. Proposals are accepted 15 to 30 March, until 11:30 PM India time. Organisations are announced on 18 February, but pick one and start contributing before then."
  },
  {
   "id": "winter-in",
@@ -107,7 +107,7 @@
   "deadline": null,
   "confirmed": true,
   "url": "https://www.citadel.com/careers/open-opportunities/students/internships/",
-  "note": "LIVE NOW, rolling — ~70% of offers signed by mid-October. QR/QT/SWE tracks; apply to multiple."
+  "note": "Rolling, but most offers go out in autumn. If a 2027 role is still listed, apply now; otherwise prepare for the August opening."
  },
  {
   "id": "js-27",
@@ -187,7 +187,7 @@
   "deadline": null,
   "confirmed": true,
   "url": "https://platform.worldquantbrain.com/",
-  "note": "Rolling, remote, open to 1st-years. Build alphas online → paid consultancy. Best quant entry point available to you TODAY."
+  "note": "Remote and open to first-years. Build trading signals online and earn as a consultant. The easiest way into quant."
  },
  {
   "id": "in-props",
@@ -204,20 +204,20 @@
   "section": "research",
   "title": "Neuromatch Academy — Computational Neuroscience 2027",
   "org": "Neuromatch (remote)",
-  "deadline": "2027-03-15",
-  "confirmed": false,
+  "deadline": "2027-03-17",
+  "confirmed": true,
   "url": "https://neuromatch.io/computational-neuroscience/",
-  "note": "Apps open Feb 2027, close ~mid-March; course runs July. Income-adjusted fees. THE entry into comp-neuro."
+  "note": "Applications open on 10 February 2027. The course runs 5 to 23 July. Fees are adjusted to local income. A good way into computational neuroscience."
  },
  {
   "id": "nma-dl",
   "section": "research",
   "title": "Neuromatch Academy — Deep Learning / NeuroAI 2027",
   "org": "Neuromatch (remote)",
-  "deadline": "2027-03-15",
-  "confirmed": false,
+  "deadline": "2027-03-17",
+  "confirmed": true,
   "url": "https://neuromatch.io/courses/",
-  "note": "Same portal & window as comp-neuro track. Group research project + mentor included."
+  "note": "Same portal and dates as the computational neuroscience course: applications open on 10 February 2027. Includes a group research project and a mentor."
  },
  {
   "id": "mitacs-27",
@@ -242,12 +242,12 @@
  {
   "id": "epfl-e3",
   "section": "research",
-  "title": "EPFL E3 Excellence Internship 2027",
+  "title": "Summer@EPFL 2028",
   "org": "EPFL, Switzerland",
-  "deadline": "2026-12-01",
-  "confirmed": false,
-  "url": "https://www.epfl.ch/schools/ic/education/excellence-internships/",
-  "note": "Paid summer research at a top-5 European CS school."
+  "deadline": "2027-11-28",
+  "confirmed": true,
+  "url": "https://summer.epfl.ch",
+  "note": "Three-month research fellowship in computer science, Lausanne. The 2027 round has closed; the next deadline is 28 November 2027."
  },
  {
   "id": "eth-ssrf",
@@ -257,7 +257,7 @@
   "deadline": "2026-12-15",
   "confirmed": false,
   "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
-  "note": "CS dept fellowship, fully funded, undergrads welcome (2 yrs of study by start)."
+  "note": "Fully funded summer research in the computer science department, after two years of study. Closes in mid-December each year."
  },
  {
   "id": "ias-srfp",
@@ -272,12 +272,12 @@
  {
   "id": "spar",
   "section": "research",
-  "title": "SPAR — Supervised Program for Alignment Research (remote)",
+  "title": "SPAR, Spring 2027 (remote AI safety research)",
   "org": "SPAR",
-  "deadline": "2026-08-15",
-  "confirmed": false,
+  "deadline": "2027-01-13",
+  "confirmed": true,
   "url": "https://sparai.org/",
-  "note": "Remote, part-time AI-safety research with a mentor. Two rounds/year; undergrad-friendly."
+  "note": "Part-time and remote, with a mentor. The spring round also has hands-on projects that are not research. The next round opens around July."
  },
  {
   "id": "mlc",
@@ -307,7 +307,7 @@
   "deadline": null,
   "confirmed": true,
   "url": "https://csrankings.org/",
-  "note": "Rolling. Open the preparation notes above — full hunting strategy + email template inside."
+  "note": "Write to professors directly. The prep notes above have the method and what to put in the email."
  },
  {
   "id": "anthropic-fellows",
@@ -317,17 +317,17 @@
   "deadline": null,
   "confirmed": true,
   "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/",
-  "note": "4-month paid AI-safety research, $11–15K/mo. Aimed at strong engineers (no PhD required). Aspirational — build toward it."
+  "note": "Paid AI safety research. The January cohort closed on 18 October. Applications are rolling, so check the page for the next one. No PhD needed, but strong engineering is."
  },
  {
   "id": "mats",
   "section": "fellowship",
-  "title": "MATS — ML Alignment Theory Scholars (Winter 2027)",
+  "title": "MATS Summer 2027 (AI safety research)",
   "org": "MATS",
-  "deadline": "2026-10-01",
-  "confirmed": false,
-  "url": "https://www.matsprogram.org/",
-  "note": "Mentored alignment research (Berkeley + remote streams). Apps ~Oct for winter cohort."
+  "deadline": "2027-01-10",
+  "confirmed": true,
+  "url": "https://www.matsprogram.org/apply",
+  "note": "Fully funded, 1 June to 20 August 2027 in Berkeley or London. USD 6,400 a month plus housing, meals and travel. The largest cohort so far: 220 fellows."
  },
  {
   "id": "cohere-scholars",
@@ -337,7 +337,7 @@
   "deadline": "2026-08-29",
   "confirmed": false,
   "url": "https://cohere.com/research/scholars-program",
-  "note": "8-month paid, remote-friendly research residency. No PhD needed; unusual backgrounds welcome."
+  "note": "Eight months, paid and remote-friendly. No PhD needed. The page currently lists internships, with summer applications opening in January 2027."
  },
  {
   "id": "fatima",
@@ -386,7 +386,7 @@
   "org": "Amazon India",
   "deadline": "2026-08-31",
   "confirmed": false,
-  "url": "https://unstop.com/",
+  "url": "https://unstop.com/hackathons",
   "note": "Amazon's India hackathon — finalists routinely receive PPI conversations. Watch Unstop for the drop."
  },
  {
@@ -394,10 +394,10 @@
   "section": "hackathon",
   "title": "Microsoft Imagine Cup 2027",
   "org": "Microsoft",
-  "deadline": "2026-12-15",
-  "confirmed": false,
+  "deadline": "2027-02-28",
+  "confirmed": true,
   "url": "https://imaginecup.microsoft.com/",
-  "note": "Global student startup/AI competition; rounds run into spring 2027."
+  "note": "Now aimed at student and early startups, with seven industry categories. The top student startup wins USD 25,000."
  },
  {
   "id": "genai-x",
@@ -437,7 +437,7 @@
   "deadline": null,
   "confirmed": true,
   "url": "https://mlh.io/seasons/2027/events",
-  "note": "Rolling calendar of student hackathons incl. India + digital-only events."
+  "note": "Student hackathons worldwide. In India this January: DeFy’27 in Chennai (9 to 10) and Techacks 5.0 in Rajpura (15 to 16)."
  },
  {
   "id": "devfolio",
@@ -447,7 +447,7 @@
   "deadline": null,
   "confirmed": true,
   "url": "https://devfolio.co/hackathons",
-  "note": "The two boards where every Indian hackathon drops first. Scraper watches these."
+  "note": "The two sites where most Indian hackathons appear first."
  },
  {
   "id": "wow-26",
@@ -466,28 +466,28 @@
   "org": "Adobe",
   "deadline": "2026-10-15",
   "confirmed": false,
-  "url": "https://research.adobe.com/scholarship/",
-  "note": "Covers tuition + Adobe India internship + mentor + GHC India trip."
+  "url": "https://research.adobe.com/",
+  "note": "Tuition, an Adobe India internship and a mentor. The old scholarship page is gone and no new round has been announced, so check Adobe Research."
  },
  {
   "id": "gen-google",
   "section": "women",
   "title": "Generation Google Scholarship 2027 (APAC)",
   "org": "Google",
-  "deadline": "2026-12-31",
+  "deadline": "2027-08-14",
   "confirmed": false,
   "url": "https://buildyourfuture.withgoogle.com/scholarships/generation-google-scholarship-apac",
-  "note": "USD 2,500 + community for women in CS, 1st/2nd years eligible."
+  "note": "USD 2,500 for women in computer science across Asia-Pacific. No 2027 dates yet. The 2025 round closed on 14 August and also stopped at 1,250 applications, so apply early."
  },
  {
-  "id": "ghc-india",
+  "id": "ghci-27",
   "section": "women",
-  "title": "Grace Hopper Celebration India 2026",
+  "title": "Grace Hopper Celebration India 2027 (Bengaluru)",
   "org": "AnitaB.org",
-  "deadline": "2026-09-30",
-  "confirmed": false,
-  "url": "https://ghcindia.anitab.org/",
-  "note": "Bengaluru, ~November. Massive career fair — companies interview on the floor. Student scholarships available."
+  "deadline": "2027-01-20",
+  "confirmed": true,
+  "url": "https://ghci.anitabindia.org",
+  "note": "20 to 22 January 2027 at KTPO, Bengaluru. Day 1 is for people under 25, with workshops and recruiters. The date shown is the first day, so buy a pass before then."
  },
  {
   "id": "hrt-wit",
@@ -530,14 +530,14 @@
   "note": "2-year program for women engineers in India, 1st/2nd years — scholarship + Google mentorship."
  },
  {
-  "id": "yc-w27",
+  "id": "yc-p27",
   "section": "startup",
-  "title": "Y Combinator Winter 2027 batch",
+  "title": "Y Combinator Spring 2027 batch",
   "org": "Y Combinator",
-  "deadline": "2026-08-04",
-  "confirmed": false,
+  "deadline": "2027-02-22",
+  "confirmed": true,
   "url": "https://www.ycombinator.com/apply",
-  "note": "Free Startup School is open anytime."
+  "note": "Closes 8 PM Pacific time, with a reply by 12 March. The batch runs March to June in San Francisco. Startup School is free at any time."
  },
  {
   "id": "neo",
@@ -566,7 +566,7 @@
   "org": "Tata Group",
   "deadline": "2026-09-30",
   "confirmed": false,
-  "url": "https://unstop.com/",
+  "url": "https://unstop.com/hackathons",
   "note": "India's largest student ideathon — student track, big prize pool, opens ~Aug–Sep."
  },
  {
@@ -666,18 +666,18 @@
   "org": "Citadel × Correlation One",
   "deadline": null,
   "confirmed": true,
-  "url": "https://www.correlation-one.com/citadel",
+  "url": "https://www.correlation-one.com/",
   "note": "Rolling invitations year-round, incl. women's datathons — a real interview side-door into Citadel."
  },
  {
-  "id": "ntu-ic",
+  "id": "ntu-gcf",
   "section": "research",
-  "title": "NTU India Connect Research Internship (winter 2026 intake)",
+  "title": "NTU Global Connect Fellowship 2027 (Singapore)",
   "org": "NTU Singapore",
-  "deadline": "2026-09-30",
-  "confirmed": false,
-  "url": "https://www.ntu.edu.sg/education/india-connect-sg",
-  "note": "2–6 month research at NTU for Indian students; winter intake apps ~Sep. Remote options have existed."
+  "deadline": "2027-02-15",
+  "confirmed": true,
+  "url": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship",
+  "note": "Applications run 15 January to 15 February. Two months of research in July and August 2027 with SGD 5,000 and housing. Only for students graduating in 2027 or 2028."
  },
  {
   "id": "aisc-27",
@@ -716,7 +716,7 @@
   "org": "Myntra",
   "deadline": "2026-07-31",
   "confirmed": false,
-  "url": "https://unstop.com/",
+  "url": "https://unstop.com/hackathons",
   "note": "Women-only hackathon → PPIs. Registration typically closes late July — check Unstop NOW."
  },
  {
@@ -736,7 +736,7 @@
   "org": "TechGig",
   "deadline": "2026-09-30",
   "confirmed": false,
-  "url": "https://www.techgig.com/geekgoddess",
+  "url": "https://www.techgig.com/",
   "note": "India's largest women-in-tech coding competition; hiring partners interview finalists."
  },
  {
@@ -756,8 +756,8 @@
   "org": "Walmart Global Tech",
   "deadline": "2027-01-15",
   "confirmed": false,
-  "url": "https://unstop.com/",
-  "note": "Women-only coding contest → internships/offers. Reg. usually Dec–Jan."
+  "url": "https://unstop.com/hackathons",
+  "note": "Women-only coding contest that leads to internships and offers. Registration usually opens December to January. No 2027 date announced yet, so watch Unstop."
  },
  {
   "id": "fk-runway",
@@ -766,8 +766,8 @@
   "org": "Flipkart",
   "deadline": "2027-02-15",
   "confirmed": false,
-  "url": "https://unstop.com/",
-  "note": "Women-only challenge → SDE internship PPOs. Reg. ~Jan–Feb."
+  "url": "https://unstop.com/hackathons",
+  "note": "Women-only challenge that leads to internships. Registration is usually January to February. No 2027 date announced yet."
  },
  {
   "id": "codess-cafe",
@@ -778,5 +778,75 @@
   "confirmed": true,
   "url": "https://codess.cafe/",
   "note": "Rolling. Peer + senior mentorship circle for Indian women engineers; cohorts open periodically."
+ },
+ {
+  "id": "cern-27",
+  "section": "research",
+  "title": "CERN Summer Student Programme 2027 (Geneva)",
+  "org": "CERN",
+  "deadline": "2027-01-21",
+  "confirmed": true,
+  "url": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
+  "note": "Two months at CERN from 14 June 2027, for physics, computing and engineering students. Open to people from non-member countries such as India. CHF 94 a day towards living costs."
+ },
+ {
+  "id": "cern-openlab-27",
+  "section": "tech",
+  "title": "CERN openlab Summer Students 2027 (Geneva)",
+  "org": "CERN",
+  "deadline": "2027-01-21",
+  "confirmed": true,
+  "url": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/",
+  "note": "The computing track at CERN, starting 21 June 2027. Separate application from the main summer programme."
+ },
+ {
+  "id": "jncasr-27",
+  "section": "research",
+  "title": "JNCASR Summer Research Fellowship 2027 (India)",
+  "org": "JNCASR",
+  "deadline": "2027-01-15",
+  "confirmed": true,
+  "url": "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp",
+  "note": "Two months of research between April and July, ₹12,500 a month plus travel. Open to first to third year B.Tech and B.E. students."
+ },
+ {
+  "id": "amgen-tokyo-27",
+  "section": "research",
+  "title": "Amgen Scholars 2027, University of Tokyo",
+  "org": "University of Tokyo",
+  "deadline": "2027-02-01",
+  "confirmed": true,
+  "url": "https://www.u-tokyo.ac.jp/en/prospective-students/amgen_program.html",
+  "note": "Summer research for undergraduates at universities in Asia, with travel and a stipend. Closes 3 PM Japan time, which is 11:30 AM in India. Other hosts take separate applications."
+ },
+ {
+  "id": "kairos-27",
+  "section": "hackathon",
+  "title": "KAIROS 2027 (Chennai, 22 to 24 January)",
+  "org": "Sathyabama",
+  "deadline": "2027-01-05",
+  "confirmed": true,
+  "url": "https://www.kairos2027.in/",
+  "note": "48 hours, open to engineering students across India. ₹400 per team for the online round, then ₹400 per person for the final."
+ },
+ {
+  "id": "qnh-27",
+  "section": "hackathon",
+  "title": "Quantumard National Hackathon 2027 (online)",
+  "org": "Quantumard",
+  "deadline": "2027-01-10",
+  "confirmed": true,
+  "url": "https://qnh.quantumard.com/",
+  "note": "Phase 1 is free: submit an idea, no prototype needed. Later phases have a fee."
+ },
+ {
+  "id": "hackcelerate-27",
+  "section": "hackathon",
+  "title": "Hackcelerate ’27 (Chennai, 29 to 30 January)",
+  "org": "SRM Ramapuram",
+  "deadline": "2027-01-20",
+  "confirmed": true,
+  "url": "https://www.hackcelerate.org/",
+  "note": "24 hours, teams of two to four, ₹200 per team. Send a slide deck by the deadline to be shortlisted."
  }
 ]
