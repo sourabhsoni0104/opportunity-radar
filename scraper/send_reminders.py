@@ -44,7 +44,7 @@ def compose(urgent, soon, board_url: str) -> tuple[str, str]:
     if urgent:
         body += ["Closes within 24 hours\n"] + lines(urgent, lambda h: f"{h:.0f} hours left")
     if soon:
-        body += ["Closes within 5 days\n"] + lines(soon, lambda h: f"{h / 24:.0f} days left")
+        body += ["Closes within 5 days\n"] + lines(soon, lambda h: f"{h / 24:.0f} day{'s' if h >= 36 else ''} left")
     if board_url:
         body.append(f"Full board: {board_url}")
     body.append("Estimated dates are projected from last year. Check the link.")
