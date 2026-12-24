@@ -850,6 +850,86 @@
   "note": "24 hours, teams of two to four, ₹200 per team. Send a slide deck by the deadline to be shortlisted."
  },
  {
+  "id": "scr-consumers-credit-union-enterprise-data-solutions-intern",
+  "section": "tech",
+  "title": "Enterprise Data Solutions Intern — Consumers Credit Union",
+  "org": "Consumers Credit Union",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec",
+  "note": "Lake Forest, IL. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-cincinnati-financial-data-science-intern",
+  "section": "tech",
+  "title": "Data Science Intern — Cincinnati Financial",
+  "org": "Cincinnati Financial",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
+  "note": "Fairfield, OH. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-metropolitan-transportation-authority-ridership-analysis-modeling-intern",
+  "section": "tech",
+  "title": "Ridership Analysis Modeling Intern — Metropolitan Transportation Authority",
+  "org": "Metropolitan Transportation Authority",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false",
+  "note": "NYC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-evolve-technology-machine-learning-engineer-intern-edge-ai-model-optimization",
+  "section": "tech",
+  "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization — Evolve Technology",
+  "org": "Evolve Technology",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
+  "note": "Waltham, MA. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-kipp-dc-data-analyst-intern",
+  "section": "tech",
+  "title": "Data Analyst Intern — KIPP DC",
+  "org": "KIPP DC",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
+  "note": "Washington, DC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-oceanx-data-ai-intern",
+  "section": "tech",
+  "title": "Data & AI Intern — OceanX",
+  "org": "OceanX",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
+  "note": "NYC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-oceanx-ocean-data-applications-intern",
+  "section": "tech",
+  "title": "Ocean Data Applications Intern — OceanX",
+  "org": "OceanX",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301906004",
+  "note": "NYC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-connor-clark-lunn-financial-group-investment-data-architecture-intern",
+  "section": "tech",
+  "title": "Investment Data Architecture Intern — Connor, Clark & Lunn Financial Group",
+  "org": "Connor, Clark & Lunn Financial Group",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009",
+  "note": "Vancouver, BC, Canada. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
   "id": "scr-intera-environmental-science-intern-data-management-technology",
   "section": "tech",
   "title": "Environmental Science Intern - Data Management & Technology — INTERA",
@@ -970,6 +1050,36 @@
   "note": "Schaumburg, IL. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
+  "id": "scr-adobe-gtm-ai-engineer-intern",
+  "section": "tech",
+  "title": "GTM AI Engineer Intern — Adobe",
+  "org": "Adobe",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+  "note": "San Jose, CA. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-genentech-intern-multiple-teams",
+  "section": "tech",
+  "title": "Intern - Multiple Teams — Genentech",
+  "org": "Genentech",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079",
+  "note": "South SF. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-silna-health-ai-deployment-analyst-intern",
+  "section": "tech",
+  "title": "AI Deployment Analyst Intern — Silna Health",
+  "org": "Silna Health",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
+  "note": "NYC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
   "id": "scr-synopsys-ai-intern",
   "section": "tech",
   "title": "AI Intern — Synopsys",
@@ -988,115 +1098,5 @@
   "confirmed": true,
   "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
   "note": "Chicago, IL. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-tesla-cell-engineer-intern-cell-qualification-fleet-analysis",
-  "section": "tech",
-  "title": "Cell Engineer Intern - Cell Qualification, Fleet Analysis — Tesla",
-  "org": "Tesla",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://www.tesla.com/careers/search/job/293429",
-  "note": "Palo Alto, CA. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-port-authority-ny-nj-summer-intern-tunnel-bridges-and-terminals-revenue-and-recovery",
-  "section": "tech",
-  "title": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery — Port Authority NY NJ",
-  "org": "Port Authority NY NJ",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false",
-  "note": "NYC. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-encepta-data-architecture-co-op",
-  "section": "tech",
-  "title": "Data Architecture Co-op — Encepta",
-  "org": "Encepta",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://encepta.bamboohr.com/careers/190/",
-  "note": "Burnaby, BC, Canada. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-cylndr-studios-junior-developer-intern",
-  "section": "tech",
-  "title": "Junior Developer Intern — CYLNDR Studios",
-  "org": "CYLNDR Studios",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
-  "note": "Durham, NC; NYC. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-rally-assets-impact-analyst-intern-two-positions-available",
-  "section": "tech",
-  "title": "Impact Analyst Intern - Two positions available — Rally Assets",
-  "org": "Rally Assets",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://rallyassets.bamboohr.com/careers/77/",
-  "note": "Toronto, ON, Canada. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-accuweather-forecasting-intern",
-  "section": "tech",
-  "title": "Forecasting Intern — AccuWeather",
-  "org": "AccuWeather",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://job-boards.greenhouse.io/accuweather/jobs/8509792",
-  "note": "Wichita, KS. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-illinois-tool-works-software-development-intern",
-  "section": "tech",
-  "title": "Software Development Intern — Illinois Tool Works",
-  "org": "Illinois Tool Works",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://careers.itw.com/global/en/job/JR11781",
-  "note": "Florida. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-phoenix-contact-business-intelligence-intern",
-  "section": "tech",
-  "title": "Business Intelligence Intern — Phoenix Contact",
-  "org": "Phoenix Contact",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003",
-  "note": "Harrisburg, PA. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-techo-bloc-data-management-intern-operations",
-  "section": "tech",
-  "title": "Data Management Intern - Operations — Techo-Bloc",
-  "org": "Techo-Bloc",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168564360",
-  "note": "Saint-Hubert, Longueuil, QC, Canada. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-tesla-software-engineer-intern-integration-tools",
-  "section": "tech",
-  "title": "Software Engineer Intern - Integration Tools — Tesla",
-  "org": "Tesla",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://www.tesla.com/careers/search/job/293543",
-  "note": "Palo Alto, CA. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-rolls-royce-motorcars-it-innovation-research-intern-summer-2027",
-  "section": "tech",
-  "title": "IT Innovation & Research Intern - Summer 2027 — Rolls-Royce Motorcars",
-  "org": "Rolls-Royce Motorcars",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors",
-  "note": "Greenville, SC. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
  }
 ]
