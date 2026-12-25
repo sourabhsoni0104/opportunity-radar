@@ -850,6 +850,66 @@
   "note": "24 hours, teams of two to four, ₹200 per team. Send a slide deck by the deadline to be shortlisted."
  },
  {
+  "id": "scr-type-one-energy-computational-physicist-intern",
+  "section": "tech",
+  "title": "Computational Physicist Intern — Type One Energy",
+  "org": "Type One Energy",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
+  "note": "Vancouver, BC, Canada. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-public-service-enterprise-group-it-intern-eaps-integration",
+  "section": "tech",
+  "title": "IT Intern - EAPS Integration — Public Service Enterprise Group",
+  "org": "Public Service Enterprise Group",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors",
+  "note": "Newark, NJ. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-point72-quantitative-researcher-intern",
+  "section": "quant",
+  "title": "Quantitative Researcher Intern — Point72",
+  "org": "Point72",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://boards.greenhouse.io/point72/jobs/8999284002",
+  "note": "London, UK; Paris, France; Hong Kong. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-evolve-technology-applied-scientist-intern-cv-sensor-fusion",
+  "section": "tech",
+  "title": "Applied Scientist Intern - CV & Sensor Fusion — Evolve Technology",
+  "org": "Evolve Technology",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+  "note": "Waltham, MA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-summit-credit-union-software-application-engineer-intern",
+  "section": "tech",
+  "title": "Software/Application Engineer Intern — Summit Credit Union",
+  "org": "Summit Credit Union",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
+  "note": "Cottage Grove, WI. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-summit-credit-union-data-analyst-intern",
+  "section": "tech",
+  "title": "Data Analyst Intern — Summit Credit Union",
+  "org": "Summit Credit Union",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
+  "note": "Cottage Grove, WI. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
   "id": "scr-consumers-credit-union-enterprise-data-solutions-intern",
   "section": "tech",
   "title": "Enterprise Data Solutions Intern — Consumers Credit Union",
@@ -858,6 +918,66 @@
   "confirmed": true,
   "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec",
   "note": "Lake Forest, IL. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-guardant-health-performance-analytics-intern",
+  "section": "tech",
+  "title": "Performance Analytics Intern — Guardant Health",
+  "org": "Guardant Health",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
+  "note": "Palo Alto, CA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-guardant-health-software-ai-intern",
+  "section": "tech",
+  "title": "Software AI Intern — Guardant Health",
+  "org": "Guardant Health",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+  "note": "Palo Alto, CA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-guardant-health-web-applications-intern",
+  "section": "tech",
+  "title": "Web Applications Intern — Guardant Health",
+  "org": "Guardant Health",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
+  "note": "Palo Alto, CA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-guardant-health-software-engineer-intern",
+  "section": "tech",
+  "title": "Software Engineer Intern — Guardant Health",
+  "org": "Guardant Health",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+  "note": "Palo Alto, CA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-guardant-health-ai-data-science-intern",
+  "section": "tech",
+  "title": "AI/Data Science Intern — Guardant Health",
+  "org": "Guardant Health",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+  "note": "Palo Alto, CA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-s-p-global-client-analytics-and-insights-intern-client-analytics-and-insights-totem",
+  "section": "tech",
+  "title": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem — S&P Global",
+  "org": "S&P Global",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
+  "note": "London, UK. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
   "id": "scr-cincinnati-financial-data-science-intern",
@@ -978,125 +1098,5 @@
   "confirmed": true,
   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005",
   "note": "Danbury, CT. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-chubb-summer-intern-analytics",
-  "section": "tech",
-  "title": "Summer Intern - Analytics — Chubb",
-  "org": "Chubb",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
-  "note": "Markham, ON, Canada. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-sps-commerce-software-engineer-intern",
-  "section": "tech",
-  "title": "Software Engineer Intern — SPS Commerce",
-  "org": "SPS Commerce",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
-  "note": "Minneapolis, MN. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-neurocrine-biosciences-omnichannel-analytics-intern",
-  "section": "tech",
-  "title": "Omnichannel Analytics Intern — Neurocrine Biosciences",
-  "org": "Neurocrine Biosciences",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582",
-  "note": "San Diego, CA. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-neurocrine-biosciences-r-d-it-analyst-applied-ai-intern",
-  "section": "tech",
-  "title": "R&D IT Analyst & Applied AI Intern — Neurocrine Biosciences",
-  "org": "Neurocrine Biosciences",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
-  "note": "San Diego, CA. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-neurocrine-biosciences-clinical-solutions-data-engineering-intern",
-  "section": "tech",
-  "title": "Clinical Solutions Data Engineering Intern — Neurocrine Biosciences",
-  "org": "Neurocrine Biosciences",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
-  "note": "San Diego, CA. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-bdo-canada-technical-consulting-co-op-intern-multiple-teams",
-  "section": "tech",
-  "title": "Technical Consulting Co-op Intern - Multiple Teams — BDO Canada",
-  "org": "BDO Canada",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558",
-  "note": "Toronto, ON, Canada; Calgary, AB, Canada; Oakville, ON, Canada and 3 more. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-motorola-solutions-data-scientist-intern",
-  "section": "tech",
-  "title": "Data Scientist Intern — Motorola Solutions",
-  "org": "Motorola Solutions",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
-  "note": "Schaumburg, IL. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-adobe-gtm-ai-engineer-intern",
-  "section": "tech",
-  "title": "GTM AI Engineer Intern — Adobe",
-  "org": "Adobe",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
-  "note": "San Jose, CA. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-genentech-intern-multiple-teams",
-  "section": "tech",
-  "title": "Intern - Multiple Teams — Genentech",
-  "org": "Genentech",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079",
-  "note": "South SF. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-silna-health-ai-deployment-analyst-intern",
-  "section": "tech",
-  "title": "AI Deployment Analyst Intern — Silna Health",
-  "org": "Silna Health",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
-  "note": "NYC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-synopsys-ai-intern",
-  "section": "tech",
-  "title": "AI Intern — Synopsys",
-  "org": "Synopsys",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://synopsys.avature.net/careers/JobDetail/20168",
-  "note": "Sunnyvale, CA. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-infleqtion-quantum-software-intern",
-  "section": "tech",
-  "title": "Quantum Software Intern — Infleqtion",
-  "org": "Infleqtion",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
-  "note": "Chicago, IL. Posted 22 Dec 2026. From the Simplify tracker; rolling, so apply early."
  }
 ]
