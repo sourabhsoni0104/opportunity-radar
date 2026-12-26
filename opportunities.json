@@ -850,253 +850,253 @@
   "note": "24 hours, teams of two to four, ₹200 per team. Send a slide deck by the deadline to be shortlisted."
  },
  {
-  "id": "scr-type-one-energy-computational-physicist-intern",
+  "id": "scr-municipality-of-chatham-kent-student-geographic-information-systems-intern-gis",
   "section": "tech",
-  "title": "Computational Physicist Intern — Type One Energy",
-  "org": "Type One Energy",
+  "title": "Student Geographic Information Systems Intern - GIS — Municipality of Chatham-Kent",
+  "org": "Municipality of Chatham-Kent",
   "deadline": null,
   "confirmed": true,
-  "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
-  "note": "Vancouver, BC, Canada. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d",
+  "note": "Chatham-Kent, ON, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-public-service-enterprise-group-it-intern-eaps-integration",
+  "id": "scr-district-municipality-of-muskoka-summer-student-911-verification-intern-verification",
   "section": "tech",
-  "title": "IT Intern - EAPS Integration — Public Service Enterprise Group",
-  "org": "Public Service Enterprise Group",
+  "title": "Summer Student - 911 Verification Intern - Verification — District Municipality of Muskoka",
+  "org": "District Municipality of Muskoka",
   "deadline": null,
   "confirmed": true,
-  "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors",
-  "note": "Newark, NJ. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62",
+  "note": "Bracebridge, ON, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-point72-quantitative-researcher-intern",
+  "id": "scr-deloitte-praticien-en-ing-nierie-intern-eai-d-ing-nierie",
+  "section": "tech",
+  "title": "Praticien en ingénierie Intern - Eai&D, Ingénierie — Deloitte",
+  "org": "Deloitte",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors",
+  "note": "Montreal, QC, Canada; Toronto, ON, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-deloitte-tech-transformation-intern-ai-data-data-modernization-migration",
+  "section": "tech",
+  "title": "Tech & Transformation Intern - AI & Data-Data Modernization & Migration — Deloitte",
+  "org": "Deloitte",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors",
+  "note": "Montreal, QC, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-deloitte-technology-and-transformation-intern-ai-and-data-data-modernization-and-migration",
+  "section": "tech",
+  "title": "Technology and Transformation Intern - AI and Data, Data Modernization and Migration — Deloitte",
+  "org": "Deloitte",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors",
+  "note": "Montreal, QC, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-deloitte-analyst-intern-analytic-insights",
+  "section": "tech",
+  "title": "Analyst Intern - Analytic Insights — Deloitte",
+  "org": "Deloitte",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors",
+  "note": "Toronto, ON, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-deloitte-analyst-intern-regulatory-compliance-data-technology-enablement",
+  "section": "tech",
+  "title": "Analyst Intern - Regulatory & Compliance Data & Technology Enablement — Deloitte",
+  "org": "Deloitte",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors",
+  "note": "Toronto, ON, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-deloitte-analyst-intern-financial-engineering-modeling",
   "section": "quant",
-  "title": "Quantitative Researcher Intern — Point72",
-  "org": "Point72",
+  "title": "Analyst Intern - Financial Engineering & Modeling — Deloitte",
+  "org": "Deloitte",
   "deadline": null,
   "confirmed": true,
-  "url": "https://boards.greenhouse.io/point72/jobs/8999284002",
-  "note": "London, UK; Paris, France; Hong Kong. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors",
+  "note": "Toronto, ON, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-evolve-technology-applied-scientist-intern-cv-sensor-fusion",
+  "id": "scr-randa-apparel-accessories-data-analyst-intern",
   "section": "tech",
-  "title": "Applied Scientist Intern - CV & Sensor Fusion — Evolve Technology",
-  "org": "Evolve Technology",
+  "title": "Data Analyst Intern — Randa Apparel & Accessories",
+  "org": "Randa Apparel & Accessories",
   "deadline": null,
   "confirmed": true,
-  "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
-  "note": "Waltham, MA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1",
+  "note": "Farmers Branch, TX. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-summit-credit-union-software-application-engineer-intern",
+  "id": "scr-randa-apparel-accessories-it-product-project-management-intern",
   "section": "tech",
-  "title": "Software/Application Engineer Intern — Summit Credit Union",
-  "org": "Summit Credit Union",
+  "title": "IT Product/Project Management Intern — Randa Apparel & Accessories",
+  "org": "Randa Apparel & Accessories",
   "deadline": null,
   "confirmed": true,
-  "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
-  "note": "Cottage Grove, WI. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1",
+  "note": "Rosemont, IL. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-summit-credit-union-data-analyst-intern",
+  "id": "scr-lockheed-martin-engineering-intern-rms-core",
   "section": "tech",
-  "title": "Data Analyst Intern — Summit Credit Union",
-  "org": "Summit Credit Union",
+  "title": "Engineering Intern - RMS Core — Lockheed Martin",
+  "org": "Lockheed Martin",
   "deadline": null,
   "confirmed": true,
-  "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
-  "note": "Cottage Grove, WI. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
+  "note": "Mt Laurel Township, NJ. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-consumers-credit-union-enterprise-data-solutions-intern",
+  "id": "scr-lockheed-martin-cyber-software-engineer-intern-space",
   "section": "tech",
-  "title": "Enterprise Data Solutions Intern — Consumers Credit Union",
-  "org": "Consumers Credit Union",
+  "title": "Cyber Software Engineer Intern - Space — Lockheed Martin",
+  "org": "Lockheed Martin",
   "deadline": null,
   "confirmed": true,
-  "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec",
-  "note": "Lake Forest, IL. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
+  "note": "Herndon, VA. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-guardant-health-performance-analytics-intern",
+  "id": "scr-lockheed-martin-software-engineer-intern-technical-space",
   "section": "tech",
-  "title": "Performance Analytics Intern — Guardant Health",
-  "org": "Guardant Health",
+  "title": "Software Engineer Intern - Technical, Space — Lockheed Martin",
+  "org": "Lockheed Martin",
   "deadline": null,
   "confirmed": true,
-  "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
-  "note": "Palo Alto, CA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
+  "note": "Herndon, VA. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-guardant-health-software-ai-intern",
+  "id": "scr-lockheed-martin-software-engineer-intern-space",
   "section": "tech",
-  "title": "Software AI Intern — Guardant Health",
-  "org": "Guardant Health",
+  "title": "Software Engineer Intern - Space — Lockheed Martin",
+  "org": "Lockheed Martin",
   "deadline": null,
   "confirmed": true,
-  "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
-  "note": "Palo Alto, CA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996477854794",
+  "note": "Littleton, CO. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-guardant-health-web-applications-intern",
+  "id": "scr-lockheed-martin-software-engineer-intern-rms-core",
   "section": "tech",
-  "title": "Web Applications Intern — Guardant Health",
-  "org": "Guardant Health",
+  "title": "Software Engineer Intern - RMS Core — Lockheed Martin",
+  "org": "Lockheed Martin",
   "deadline": null,
   "confirmed": true,
-  "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
-  "note": "Palo Alto, CA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
+  "note": "Orlando, FL. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-guardant-health-software-engineer-intern",
+  "id": "scr-northrop-grumman-federal-credit-union-data-analyst-intern",
   "section": "tech",
-  "title": "Software Engineer Intern — Guardant Health",
-  "org": "Guardant Health",
+  "title": "Data Analyst Intern — Northrop Grumman Federal Credit Union",
+  "org": "Northrop Grumman Federal Credit Union",
   "deadline": null,
   "confirmed": true,
-  "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
-  "note": "Palo Alto, CA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23",
+  "note": "Gardena, CA. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-guardant-health-ai-data-science-intern",
+  "id": "scr-tenet-healthcare-data-engineer-intern",
   "section": "tech",
-  "title": "AI/Data Science Intern — Guardant Health",
-  "org": "Guardant Health",
+  "title": "Data Engineer Intern — Tenet Healthcare",
+  "org": "Tenet Healthcare",
   "deadline": null,
   "confirmed": true,
-  "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
-  "note": "Palo Alto, CA. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291",
+  "note": "Dallas, TX. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-s-p-global-client-analytics-and-insights-intern-client-analytics-and-insights-totem",
+  "id": "scr-mapei-analytics-specialist-intern",
   "section": "tech",
-  "title": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem — S&P Global",
-  "org": "S&P Global",
+  "title": "Analytics Specialist Intern — Mapei",
+  "org": "Mapei",
   "deadline": null,
   "confirmed": true,
-  "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
-  "note": "London, UK. Posted 24 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868",
+  "note": "Deerfield Beach, FL. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-cincinnati-financial-data-science-intern",
-  "section": "tech",
-  "title": "Data Science Intern — Cincinnati Financial",
-  "org": "Cincinnati Financial",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
-  "note": "Fairfield, OH. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-metropolitan-transportation-authority-ridership-analysis-modeling-intern",
-  "section": "tech",
-  "title": "Ridership Analysis Modeling Intern — Metropolitan Transportation Authority",
-  "org": "Metropolitan Transportation Authority",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false",
-  "note": "NYC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-evolve-technology-machine-learning-engineer-intern-edge-ai-model-optimization",
-  "section": "tech",
-  "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization — Evolve Technology",
-  "org": "Evolve Technology",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
-  "note": "Waltham, MA. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-kipp-dc-data-analyst-intern",
-  "section": "tech",
-  "title": "Data Analyst Intern — KIPP DC",
-  "org": "KIPP DC",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
-  "note": "Washington, DC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-oceanx-data-ai-intern",
-  "section": "tech",
-  "title": "Data & AI Intern — OceanX",
-  "org": "OceanX",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
-  "note": "NYC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-oceanx-ocean-data-applications-intern",
-  "section": "tech",
-  "title": "Ocean Data Applications Intern — OceanX",
-  "org": "OceanX",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301906004",
-  "note": "NYC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-connor-clark-lunn-financial-group-investment-data-architecture-intern",
-  "section": "tech",
-  "title": "Investment Data Architecture Intern — Connor, Clark & Lunn Financial Group",
-  "org": "Connor, Clark & Lunn Financial Group",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009",
-  "note": "Vancouver, BC, Canada. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-intera-environmental-science-intern-data-management-technology",
-  "section": "tech",
-  "title": "Environmental Science Intern - Data Management & Technology — INTERA",
-  "org": "INTERA",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187",
-  "note": "Richland, WA. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-port-authority-ny-nj-roadside-tolling-and-data-analytics-intern",
-  "section": "tech",
-  "title": "Roadside Tolling and Data Analytics Intern — Port Authority NY NJ",
-  "org": "Port Authority NY NJ",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
-  "note": "NYC. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-engelhart-quantitative-research-intern",
+  "id": "scr-los-angeles-capital-global-trading-intern",
   "section": "quant",
-  "title": "Quantitative Research Intern — Engelhart",
-  "org": "Engelhart",
+  "title": "Global Trading Intern — Los Angeles Capital",
+  "org": "Los Angeles Capital",
   "deadline": null,
   "confirmed": true,
-  "url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
-  "note": "Houston, TX. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30",
+  "note": "LA. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-veolia-manufacturing-software-engineer-intern",
+  "id": "scr-hidden-level-full-stack-software-engineer-intern-summer-2027",
   "section": "tech",
-  "title": "Manufacturing Software Engineer Intern — Veolia",
-  "org": "Veolia",
+  "title": "Full Stack Software Engineer Intern - Summer 2027 — Hidden Level",
+  "org": "Hidden Level",
   "deadline": null,
   "confirmed": true,
-  "url": "https://jobs.smartrecruiters.com/Veolia/744000168774989",
-  "note": "Boulder, CO. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
+  "note": "Syracuse, NY. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-caci-configuration-control-data-management-co-op-spring-summer-2027",
+  "id": "scr-autodesk-software-developer-intern",
   "section": "tech",
-  "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027 — CACI",
-  "org": "CACI",
+  "title": "Software Developer Intern — Autodesk",
+  "org": "Autodesk",
   "deadline": null,
   "confirmed": true,
-  "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005",
-  "note": "Danbury, CT. Posted 23 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://autodesk.eightfold.ai/careers/job/1443153772173",
+  "note": "Toronto, ON, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-autodesk-software-engineer-intern-javascript-time-tracking",
+  "section": "tech",
+  "title": "Software Engineer Intern - JavaScript, Time Tracking — Autodesk",
+  "org": "Autodesk",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://autodesk.eightfold.ai/careers/job/1443154045294",
+  "note": "Sheffield, UK. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-autodesk-software-developer-intern-time-tracking",
+  "section": "tech",
+  "title": "Software Developer Intern - Time Tracking — Autodesk",
+  "org": "Autodesk",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://autodesk.eightfold.ai/careers/job/1443154567435",
+  "note": "Montreal, QC, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-autodesk-cloud-developer-intern-time-tracking",
+  "section": "tech",
+  "title": "Cloud Developer Intern - Time Tracking — Autodesk",
+  "org": "Autodesk",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://autodesk.eightfold.ai/careers/job/1443154510155",
+  "note": "Montreal, QC, Canada. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-autodesk-software-engineer-intern-c-net-time-tracking",
+  "section": "tech",
+  "title": "Software Engineer Intern - C++/.Net, Time Tracking — Autodesk",
+  "org": "Autodesk",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://autodesk.eightfold.ai/careers/job/1443154045299",
+  "note": "Sheffield, UK. Posted 25 Dec 2026. From the Simplify tracker; rolling, so apply early."
  }
 ]
