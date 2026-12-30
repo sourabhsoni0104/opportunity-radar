@@ -870,6 +870,76 @@
   "note": "London, UK; Houston, TX; Washington, DC and 3 more. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
+  "id": "scr-loop-ai-software-engineer-intern",
+  "section": "tech",
+  "title": "AI Software Engineer Intern — Loop",
+  "org": "Loop",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
+  "note": "Chicago, IL. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-caresource-2027-summer-internship-quality-and-performance-outcomes",
+  "section": "tech",
+  "title": "2027 Summer Internship - Quality and Performance Outcomes — CareSource",
+  "org": "CareSource",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177",
+  "note": "Remote in USA. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-qualcomm-government-technologies-machine-learning-ai-engineer-intern-multiple-teams",
+  "section": "tech",
+  "title": "Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams — Qualcomm",
+  "org": "Qualcomm",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://qualcomm.eightfold.ai/careers/job/446723037891",
+  "note": "Boulder, CO; San Diego, CA. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-sharp-electronics-ai-automation-intern",
+  "section": "tech",
+  "title": "AI & Automation Intern — Sharp Electronics",
+  "org": "Sharp Electronics",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009",
+  "note": "Montvale, NJ. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-jack-henry-ai-platform-support-engineer-intern",
+  "section": "tech",
+  "title": "AI Platform Support Engineer Intern — Jack Henry",
+  "org": "Jack Henry",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://jackhenry.avature.net/careers/JobDetail/17712",
+  "note": "Allen, TX; Springfield, MO. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-forj-medical-software-engineer-intern-summer-2027",
+  "section": "tech",
+  "title": "Software Engineer Intern - Summer 2027 — Forj Medical",
+  "org": "Forj Medical",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073",
+  "note": "Vadnais Heights, MN. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
+  "id": "scr-forj-medical-design-software-engineer-intern",
+  "section": "tech",
+  "title": "Design Software Engineer Intern — Forj Medical",
+  "org": "Forj Medical",
+  "deadline": null,
+  "confirmed": true,
+  "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085",
+  "note": "St Paul, MN. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
+ },
+ {
   "id": "scr-united-states-steel-it-software-intern",
   "section": "tech",
   "title": "IT / Software Intern — United States Steel",
@@ -1000,123 +1070,53 @@
   "note": "Columbus, OH. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-boston-children-s-hospital-clinical-informatics-intern",
+  "id": "scr-omers-data-analyst-intern-capital-market-finance",
   "section": "tech",
-  "title": "Clinical Informatics Intern — Boston Children's Hospital",
-  "org": "Boston Children's Hospital",
+  "title": "Data Analyst Intern - Capital Market Finance — OMERS",
+  "org": "OMERS",
   "deadline": null,
   "confirmed": true,
-  "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860",
-  "note": "Boston, MA. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648",
+  "note": "Toronto, ON, Canada. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-boston-children-s-hospital-ai-healthcare-intern-coach-college-program",
+  "id": "scr-omers-full-stack-developer-intern",
   "section": "tech",
-  "title": "AI + Healthcare Intern - COACH College Program — Boston Children's Hospital",
-  "org": "Boston Children's Hospital",
+  "title": "Full-Stack Developer Intern — OMERS",
+  "org": "OMERS",
   "deadline": null,
   "confirmed": true,
-  "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854",
-  "note": "Boston, MA. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654",
+  "note": "Toronto, ON, Canada. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-boston-children-s-hospital-machine-learning-in-brain-image-analysis-intern-coach-college",
+  "id": "scr-omers-investment-data-operations-analyst-intern",
   "section": "tech",
-  "title": "Machine Learning in Brain Image Analysis Intern - COACH College — Boston Children's Hospital",
-  "org": "Boston Children's Hospital",
+  "title": "Investment Data Operations Analyst Intern — OMERS",
+  "org": "OMERS",
   "deadline": null,
   "confirmed": true,
-  "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774",
-  "note": "Boston, MA. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649",
+  "note": "Toronto, ON, Canada. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-boston-children-s-hospital-software-engineer-intern",
+  "id": "scr-omers-data-engineering-student-intern-analytics-ai-8-months",
   "section": "tech",
-  "title": "Software Engineer Intern — Boston Children's Hospital",
-  "org": "Boston Children's Hospital",
+  "title": "Data Engineering Student Intern - Analytics & AI, 8 Months — OMERS",
+  "org": "OMERS",
   "deadline": null,
   "confirmed": true,
-  "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762",
-  "note": "Boston, MA. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653",
+  "note": "Toronto, ON, Canada. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
  },
  {
-  "id": "scr-boston-children-s-hospital-research-data-quality-intern-college-coach-program",
+  "id": "scr-omers-software-engineer-co-op",
   "section": "tech",
-  "title": "Research Data Quality Intern - College COACH Program — Boston Children's Hospital",
-  "org": "Boston Children's Hospital",
+  "title": "Software Engineer Co-op — OMERS",
+  "org": "OMERS",
   "deadline": null,
   "confirmed": true,
-  "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765",
-  "note": "Boston, MA. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-boston-children-s-hospital-innovation-intern-coach-college-program",
-  "section": "tech",
-  "title": "Innovation Intern - COACH College Program — Boston Children's Hospital",
-  "org": "Boston Children's Hospital",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055",
-  "note": "Boston, MA. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-boston-children-s-hospital-people-analytics-intern",
-  "section": "tech",
-  "title": "People Analytics Intern — Boston Children's Hospital",
-  "org": "Boston Children's Hospital",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841",
-  "note": "Boston, MA. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-mobius-logic-computational-research-autonomous-systems-intern",
-  "section": "tech",
-  "title": "Computational Research & Autonomous Systems Intern — Mobius Logic",
-  "org": "Mobius Logic",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845",
-  "note": "Remote in USA. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-codal-full-stack-software-engineer-intern",
-  "section": "tech",
-  "title": "Full Stack Software Engineer Intern — Codal",
-  "org": "Codal",
-  "deadline": null,
-  "confirmed": true,
-  "url": "http://codal.jobs/?gh_jid=5520773008",
-  "note": "Chicago, IL. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-j-wagner-analytics-and-ai-intern",
-  "section": "tech",
-  "title": "Analytics and AI Intern — J. Wagner",
-  "org": "J. Wagner",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors",
-  "note": "Plymouth, MN. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-wec-energy-group-gis-and-survey-mapping-intern",
-  "section": "tech",
-  "title": "GIS and Survey Mapping Intern — WEC Energy Group",
-  "org": "WEC Energy Group",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors",
-  "note": "Green Bay, WI. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
- },
- {
-  "id": "scr-lactalis-category-management-insights-intern",
-  "section": "tech",
-  "title": "Category Management & Insights Intern — Lactalis",
-  "org": "Lactalis",
-  "deadline": null,
-  "confirmed": true,
-  "url": "https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533/?ats=successfactors",
-  "note": "Longueuil, QC, Canada. Posted 28 Dec 2026. From the Simplify tracker; rolling, so apply early."
+  "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655",
+  "note": "Toronto, ON, Canada. Posted 29 Dec 2026. From the Simplify tracker; rolling, so apply early."
  }
 ]
